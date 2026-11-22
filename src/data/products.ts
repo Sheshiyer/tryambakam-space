@@ -4,69 +4,69 @@ export interface Product {
   engineConnection: string;
   description: string;
   materials: string;
-  priceRange: string;
-  imageUrl: string;
+  availability: string;
+  imageUrl: string | null;
 }
 
 export const PRODUCTS: Product[] = [
   {
     id: "sacred-burnables",
     category: "Sacred Burnables",
-    engineConnection: "Engine-specific blends — different engines, different scents",
+    engineConnection: "Consultation-led Bioalchemy — candidate preparation",
     description:
-      "Smoking blends and incense crafted to support specific engine consultations. Each blend corresponds to a compass direction and kosha layer.",
-    materials: "Organic herbs, resins, sacred woods",
-    priceRange: "$30–$80",
+      "A proposed collection of botanicals and incense for ritual practice. Preparation, intended use and any retail eligibility require separate qualification.",
+    materials: "Proposed: herbs, resins and woods",
+    availability: "Not available to reserve",
     imageUrl: "/artworks/products/product-sacred-burnables.png",
   },
   {
     id: "kopina-phasion",
-    category: "Kopina / PHAS-ION",
-    engineConnection: "Bioelectric Field engine integration",
+    category: "Kopina",
+    engineConnection: "Foundational garment — first waitlist in planning",
     description:
-      "Bioelectric sacral interface — a physical instrument for measuring and modulating the body's electromagnetic field during practice.",
-    materials: "Bronze, ceramic, bioelectric sensors",
-    priceRange: "$120–$245",
-    imageUrl: "/artworks/products/product-kopina.png",
+      "A loincloth-inspired foundational garment. The first waitlist is intended for Generators and Manifesting Generators; garment specifications and launch details remain under review.",
+    materials: "Garment specification under review",
+    availability: "Not available to reserve",
+    imageUrl: null,
   },
   {
     id: "essential-oil-attars",
     category: "Essential Oil Attars",
-    engineConnection: "Resonance Architecture",
+    engineConnection: "Ritual practice — candidate collection",
     description:
-      "Engine-matched frequency attars — each oil blend tuned to the acoustic frequency synthesis of a specific engine consultation.",
-    materials: "Pure essential oils, traditional attar distillation",
-    priceRange: "$45–$95",
+      "A proposed attar and oil collection. Formula, intended use, sourcing and retail suitability remain to be qualified.",
+    materials: "Proposed: essential oils and attar preparations",
+    availability: "Not available to reserve",
     imageUrl: "/artworks/products/product-attars.png",
   },
   {
     id: "orgonite-pyramids",
     category: "Orgonite Pyramids",
-    engineConnection: "Bioelectric Field",
+    engineConnection: "Contemplative objects — candidate collection",
     description:
-      "Biofield harmonizers cast with the Tryambakam sigil. Designed to create a coherent electromagnetic environment for practice.",
-    materials: "Orgonite resin, metal shavings, crystals, bronze sigil",
-    priceRange: "$80–$165",
+      "A proposed collection of pyramidal ritual objects. The concept does not establish a measurable effect on the body or its surroundings.",
+    materials: "Proposed: resin, metal and crystals",
+    availability: "Not available to reserve",
     imageUrl: "/artworks/products/product-orgonite.png",
   },
   {
     id: "crystal-arrays",
     category: "Crystal Arrays",
-    engineConnection: "Geometric Resonance engine",
+    engineConnection: "Geometry and attention — candidate collection",
     description:
-      "Geometric resonance tools arranged in sacred geometry patterns. Each array maps to the mathematical symmetries computed by the Geometric Resonance engine.",
-    materials: "Natural crystals, dark wood base, brass fittings",
-    priceRange: "$60–$145",
+      "A proposed arrangement of crystals and geometric forms for attention and contemplation. Final designs, materials and availability remain under review.",
+    materials: "Proposed: crystals, wood and brass",
+    availability: "Not available to reserve",
     imageUrl: "/artworks/products/product-crystals.png",
   },
   {
     id: "resonance-pendants",
     category: "Resonance Pendants",
-    engineConnection: "Resonance Architecture",
+    engineConnection: "Ritual practice — candidate collection",
     description:
-      "Wearable frequency anchors — pendants cast with engine-specific sigil variations. Designed to maintain coherence between sessions.",
-    materials: "Bronze, leather cord, engraved sigil",
-    priceRange: "$55–$120",
+      "A proposed wearable reminder of practice using symbolic forms. Final design, material specification and availability remain under review.",
+    materials: "Proposed: metal, cord and engraved symbol",
+    availability: "Not available to reserve",
     imageUrl: "/artworks/products/product-pendants.png",
   },
 ];

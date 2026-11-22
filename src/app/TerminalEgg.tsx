@@ -2,7 +2,7 @@ import * as React from "react";
 import { playAudioCue } from "~/src/utils";
 import styles from "./terminal-egg.module.css";
 
-function generateApiKey(): string {
+function generatePreviewId(): string {
   const chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789";
   const segments = [8, 4, 4, 4, 12];
   return segments
@@ -15,7 +15,7 @@ function generateApiKey(): string {
 export function TerminalEgg() {
   const [isOpen, setIsOpen] = React.useState(false);
   const [logs, setLogs] = React.useState<string[]>([]);
-  const [apiKey, setApiKey] = React.useState<string | null>(null);
+  const [previewId, setPreviewId] = React.useState<string | null>(null);
   const [copied, setCopied] = React.useState(false);
   const sequence = React.useRef("");
 
@@ -25,7 +25,7 @@ export function TerminalEgg() {
 
       if (e.key === "Escape" && isOpen) {
         setIsOpen(false);
-        setApiKey(null);
+        setPreviewId(null);
         setCopied(false);
         return;
       }
@@ -41,9 +41,9 @@ export function TerminalEgg() {
         if (sequence.current.endsWith(".init") || sequence.current.endsWith("noesis")) {
           setIsOpen(true);
           sequence.current = "";
-          setApiKey(null);
+          setPreviewId(null);
           setCopied(false);
-          setLogs(["[SYSTEM] TERMINAL MODE ACTIVATED"]);
+          setLogs(["[SYSTEM] TERMINAL PREVIEW OPENED"]);
           playAudioCue("open");
         }
       }
@@ -52,9 +52,9 @@ export function TerminalEgg() {
     const handleTriggerInit = () => {
       setIsOpen(true);
       sequence.current = "";
-      setApiKey(null);
+      setPreviewId(null);
       setCopied(false);
-      setLogs(["[SYSTEM] TERMINAL MODE ACTIVATED VIA QUINE REFLECTION"]);
+      setLogs(["[SYSTEM] TERMINAL PREVIEW OPENED"]);
       playAudioCue("open");
     };
 
@@ -69,15 +69,15 @@ export function TerminalEgg() {
   React.useEffect(() => {
     if (!isOpen) return;
     const terminalLogs = [
-      "Loading Pancha Kosha arrays...",
-      "Aligning bio-electric fields...",
-      "Establishing KHA-BA-LA protocol...",
-      "Bypassing standard routing...",
-      "DECRYPTING SOMATIC CANTICLES...",
-      "== ACCESS GRANTED ==",
+      "Opening the local terminal preview...",
+      "No account or API credential is created.",
+      "Catalog: 17 public lenses + 2 supporting capabilities.",
+      "Availability depends on each service.",
+      "This preview does not unlock books or practices.",
+      "== PREVIEW READY ==",
       "",
-      "Generating Selemene Engine API key...",
-      "Tier: FREE — 17 engines × 4 compass directions",
+      "Generating a local preview identifier...",
+      "This identifier grants no API or account access.",
     ];
     let i = 0;
     const interval = setInterval(() => {
@@ -87,10 +87,10 @@ export function TerminalEgg() {
         i++;
       } else {
         clearInterval(interval);
-        // Generate and display the API key
-        const key = generateApiKey();
-        setApiKey(key);
-        setLogs((prev) => [...prev, "", `API_KEY: tn_free_${key}`]);
+        // Display a local preview identifier; it is never an authentication credential.
+        const key = generatePreviewId();
+        setPreviewId(key);
+        setLogs((prev) => [...prev, "", `PREVIEW_ID: preview_${key}`]);
         playAudioCue("open");
       }
     }, 500);
@@ -99,13 +99,13 @@ export function TerminalEgg() {
   }, [isOpen]);
 
   const handleCopy = React.useCallback(() => {
-    if (!apiKey) return;
-    navigator.clipboard.writeText(`tn_free_${apiKey}`).then(() => {
+    if (!previewId) return;
+    navigator.clipboard.writeText(`preview_${previewId}`).then(() => {
       setCopied(true);
       playAudioCue("click");
       setTimeout(() => setCopied(false), 2000);
     });
-  }, [apiKey]);
+  }, [previewId]);
 
   if (!isOpen) return null;
 
@@ -120,19 +120,19 @@ export function TerminalEgg() {
           </div>
         ))}
 
-        {apiKey && (
+        {previewId && (
           <div className={styles.apiKeySection}>
             <button type="button" className={styles.copyBtn} onClick={handleCopy}>
-              {copied ? "COPIED ✓" : "COPY API KEY"}
+              {copied ? "COPIED ✓" : "COPY PREVIEW ID"}
             </button>
             <div className={styles.apiHint}>
-              Use this key at <span className={styles.apiUrl}>/#sixteen-engines</span> to consult all 17 engines.
+              This local preview identifier grants no API or account access.
             </div>
             <div className={styles.apiHint}>Press ESC to close.</div>
           </div>
         )}
 
-        {!apiKey && logs.length > 5 && (
+        {!previewId && logs.length > 5 && (
           <div className={styles.promptLine}>
             <span className={styles.prompt}>admin@tryambakam:~# </span>
             <span className={styles.cursor}>_</span>

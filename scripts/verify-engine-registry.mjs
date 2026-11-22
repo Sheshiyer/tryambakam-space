@@ -1,79 +1,37 @@
 import { readFileSync } from "node:fs";
+import { createHash } from "node:crypto";
 import { join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 
 const ROOT = resolve(import.meta.dirname, "..");
-const REGISTRY_PATH = resolve(ROOT, "../Selemene-engine/.context/baseline/engine-matrix.json");
-
-function parseRegistry(text) {
-  try {
-    return JSON.parse(text);
-  } catch {
-    const marker = "\n  ]\n}";
-    const end = text.indexOf(marker);
-    if (end === -1) throw new Error(`${REGISTRY_PATH} is not parseable JSON and no object boundary was found.`);
-    return JSON.parse(text.slice(0, end + marker.length));
-  }
-}
-
-const registry = parseRegistry(readFileSync(REGISTRY_PATH, "utf8"));
-const registryEngines = [...registry.rust_engines, ...registry.ts_engines];
-const registryIds = new Set(registryEngines.map((engine) => engine.engine_id));
-const registryNames = new Set(registryEngines.map((engine) => engine.engine_name));
+const registry = JSON.parse(readFileSync(join(ROOT, "scripts/fixtures/selemene-engine-registry.json"), "utf8"));
 const { ENGINES } = await import(pathToFileURL(join(ROOT, "node_modules/.tmp/tryambakam-check", "engines.mjs")));
-
+const expected = new Set(registry.public_lens_ids);
+const actual = new Set(ENGINES.map((engine) => engine.selemeneEngineId));
 const failures = [];
 
-if (registry.counts.total_engines !== registryEngines.length) {
-  failures.push(`Registry counts.total_engines=${registry.counts.total_engines} but lists ${registryEngines.length} engines.`);
+if (expected.size !== 17 || registry.supporting_capability_ids.length !== 2) {
+  failures.push("Pinned catalog must distinguish 17 public lenses from 2 supporting capabilities.");
+}
+if (actual.size !== ENGINES.length) failures.push("App catalog contains duplicate Selemene IDs.");
+for (const id of expected) if (!actual.has(id)) failures.push(`App catalog is missing public lens ${id}.`);
+for (const id of actual) if (!expected.has(id)) failures.push(`App catalog has an unknown or supporting-only ID: ${id}.`);
+if (new Set(ENGINES.map((engine) => engine.id)).size !== ENGINES.length) failures.push("App catalog contains duplicate UI IDs.");
+
+// Optional source readback, never a dependency of standalone builds.
+// Example: SELEMENE_REGISTRY_SOURCE=../Selemene-engine/crates/noesis-orchestrator/src/lib.rs npm run check:engine-registry
+if (process.env.SELEMENE_REGISTRY_SOURCE) {
+  const source = readFileSync(resolve(ROOT, process.env.SELEMENE_REGISTRY_SOURCE));
+  const digest = createHash("sha256").update(source).digest("hex");
+  if (digest !== registry.source_sha256) failures.push("Pinned source hash differs; review source changes before refreshing the fixture.");
+  const match = source.toString().match(/pub const SUPPORTED_ENGINE_IDS:.*?= \[([\s\S]*?)\];/);
+  const sourceIds = new Set(match ? [...match[1].matchAll(/"([a-z-]+)"/g)].map((entry) => entry[1]) : []);
+  const pinnedIds = new Set([...expected, ...registry.supporting_capability_ids]);
+  if (sourceIds.size !== pinnedIds.size || [...pinnedIds].some((id) => !sourceIds.has(id))) failures.push("Pinned IDs differ from SUPPORTED_ENGINE_IDS.");
 }
 
-if (ENGINES.length !== registry.counts.total_engines) {
-  failures.push(`src/data/engines.ts lists ${ENGINES.length} engines but registry expects ${registry.counts.total_engines}.`);
-}
-
-for (const engine of ENGINES) {
-  if (!registryIds.has(engine.selemeneEngineId)) {
-    failures.push(`Engine ${engine.id} (${engine.name}) references unknown Selemene id "${engine.selemeneEngineId}".`);
-  }
-}
-
-const wingCopy = readFileSync(join(ROOT, "src/wing-page/data.ts"), "utf8");
-const requiredClaims = [
-  `17 mirrors`,
-  `${registry.counts.rust_engines} Rust engines`,
-  `${registry.counts.ts_engines} TypeScript lenses`,
-  `${registry.counts.total_engines} Active`,
-  `4 × ${registry.counts.total_engines} = ${4 * registry.counts.total_engines}`,
-];
-
-for (const claim of requiredClaims) {
-  if (!wingCopy.includes(claim)) failures.push(`Wing copy is missing registry-backed claim: ${claim}`);
-}
-
-for (const name of registryNames) {
-  if (!wingCopy.includes(name)) failures.push(`Wing copy does not name registered engine "${name}".`);
-}
-
-const staleClaims = [
-  "Temporal Mapping",
-  "Kosha Integration",
-  "HD Gate Synthesis",
-  "HRV Coherence",
-  "Tattva Cycles",
-  "Nakshatra Navigation",
-  "Sonic Entrainment",
-  "Purusha Witness",
-  "Meridian Clock",
-];
-
-for (const staleClaim of staleClaims) {
-  if (wingCopy.includes(staleClaim)) failures.push(`Wing copy still contains non-registry engine claim "${staleClaim}".`);
-}
-
-if (failures.length > 0) {
+if (failures.length) {
   console.error(failures.map((failure) => `- ${failure}`).join("\n"));
   process.exit(1);
 }
-
-console.log(`Verified ${ENGINES.length} app engines against ${registryEngines.length} Selemene registry entries.`);
+console.log(`Verified ${actual.size} unique public lenses and ${registry.supporting_capability_ids.length} separate capabilities against pinned Selemene ${registry.source_commit.slice(0, 12)} source.`);

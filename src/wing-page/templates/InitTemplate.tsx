@@ -46,7 +46,7 @@ export function InitTemplate({ wing, imageUrl, onClose }: Props) {
         <div className={styles.sysInfo}>
           TRYAMBAKAM NOESIS [KERNEL]
           <span className={styles.separator}>{"//"}</span>
-          ALIGNING BIO-FIELD...
+          CATALOG PREVIEW
         </div>
         <button type="button" onClick={onClose} className={styles.closeBtn}>
           [ EXIT ]
@@ -74,7 +74,7 @@ export function InitTemplate({ wing, imageUrl, onClose }: Props) {
       <div className={styles.centerConsole}>
         <div className={styles.imageBox}>
           <ProgressiveImage src={imageUrl} alt={wing.alt} className={styles.artworkImage} style={{ opacity: progress / 100 }} />
-          <div className={styles.overlayText}>{progress < 100 ? "DECRYPTING KARMA..." : "PRANA MERGED"}</div>
+          <div className={styles.overlayText}>{progress < 100 ? "LOADING PREVIEW..." : "PREVIEW READY"}</div>
         </div>
 
         <div className={styles.statusPanel}>
@@ -93,18 +93,18 @@ export function InitTemplate({ wing, imageUrl, onClose }: Props) {
           <div className={styles.progressText}>{Math.floor(progress)}% COMPLETE</div>
 
           <div className={styles.loadingLog}>
-            <div className={styles.logItem}>&gt; CALIBRATING KHA-BA-LA AXIS... [OK]</div>
-            <div className={styles.logItem}>&gt; SYNCHRONIZING BREATH PATTERNS... [OK]</div>
-            <div className={styles.logItem}>&gt; VERIFYING CONSCIOUSNESS SIGNATURE... {progress > 50 ? "[OK]" : "[WAIT]"}</div>
+            <div className={styles.logItem}>&gt; READING CATALOG METADATA... [OK]</div>
+            <div className={styles.logItem}>&gt; LOADING FOUR SPIN RANGES... [OK]</div>
+            <div className={styles.logItem}>&gt; PREPARING PROTOCOL SUMMARY... {progress > 50 ? "[OK]" : "[WAIT]"}</div>
             <div className={styles.logItem}>
               &gt; LOADING WING {wing.number} PROTOCOLS... {progress > 80 ? "[OK]" : "[WAIT]"}
             </div>
-            <div className={styles.logItem}>&gt; {progress === 100 ? "SYSTEM READY." : "PROCESSING..."}</div>
+            <div className={styles.logItem}>&gt; {progress === 100 ? "PREVIEW READY." : "PROCESSING..."}</div>
           </div>
 
           {progress === 100 && (
             <button type="button" className={styles.enterBtn} onClick={() => setShowProtocol(true)}>
-              BEGIN PROTOCOL ▸
+              VIEW PROTOCOL PREVIEW ▸
             </button>
           )}
         </div>
@@ -151,12 +151,13 @@ export function InitTemplate({ wing, imageUrl, onClose }: Props) {
             </div>
             <h3>{protocol.title}</h3>
             <p className={styles.protocolPurpose}>{protocol.purpose}</p>
+            <p>This is a catalog summary. A guided runner and saved progression are not available here.</p>
             <div className={styles.protocolElements}>
               <span className={styles.elementsLabel}>ELEMENTS</span>
               <p>{protocol.elements}</p>
             </div>
             <button type="button" className={styles.beginBtn} onClick={() => { onClose(); window.dispatchEvent(new CustomEvent("trigger-init")); }}>
-              BEGIN PROTOCOL →
+              OPEN TERMINAL PREVIEW →
             </button>
           </div>
         )}

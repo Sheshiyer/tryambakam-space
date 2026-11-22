@@ -325,3 +325,20 @@ Infinite canvas foundation by [Edoardo Lunardi](https://github.com/edoardolunard
 
 </div>
 <!-- readme-gen:end:footer -->
+
+### Source catalog verification
+
+`npm run check:engine-registry` checks the website's unique public lens IDs against
+`scripts/fixtures/selemene-engine-registry.json`. This pinned source receipt records
+the Selemene commit, path and SHA-256; it keeps this checkout independently usable.
+It distinguishes 17 public lenses from `biofield-capture` and `financial-biosensor`,
+which have separate capability contracts. It does not establish deployed availability.
+
+When the Selemene checkout is present, verify the pinned source before updating it:
+
+```sh
+SELEMENE_REGISTRY_SOURCE=../Selemene-engine/crates/noesis-orchestrator/src/lib.rs npm run check:engine-registry
+```
+
+Review changes to `SUPPORTED_ENGINE_IDS` and capability classification before
+refreshing the fixture. Do not infer a new public product from a runtime ID alone.

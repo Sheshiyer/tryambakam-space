@@ -60,8 +60,8 @@ export const WINGS: WingData[] = [
       The system succeeds when you no longer need it.",
     specs: [
       { label: "Framework", value: "Kha-Ba-La" },
-      { label: "Engines", value: "17 Active" },
-      { label: "Compass Views", value: "4 × 17 = 68" },
+      { label: "Engines", value: "17 Public Lenses" },
+      { label: "Supporting Capabilities", value: "2" },
     ],
     features: [
       {
@@ -117,7 +117,7 @@ export const WINGS: WingData[] = [
       },
     ],
     cta: "Enter Witness State",
-    ctaAction: { type: "external", target: "https://18765.tryambakam.space" },
+    ctaAction: { type: "external", target: "https://synchronocities.tryambakam.space" },
     alt: "Witness Yourself - The Observer Pattern",
   },
 
@@ -155,7 +155,7 @@ export const WINGS: WingData[] = [
           The field responds to your biology, not your beliefs.",
       },
     ],
-    cta: "Initiate Field",
+    cta: "View Field Notes",
     ctaAction: { type: "modal", target: "field-initiation" },
     alt: "Self Integration - Regenerative Intelligence Field",
   },
@@ -196,7 +196,7 @@ export const WINGS: WingData[] = [
       },
     ],
     cta: "Explore Pillars",
-    ctaAction: { type: "external", target: "https://18765.tryambakam.space" },
+    ctaAction: { type: "external", target: "https://synchronocities.tryambakam.space" },
     alt: "Three Pillars - The Elemental Trinity",
   },
 
@@ -210,36 +210,35 @@ export const WINGS: WingData[] = [
     subtitle: "The Computational Core",
     // ENHANCED: Listed ALL 17 engines by name with technical specs
     description:
-      "17 mirrors. 11 Rust engines. 6 TypeScript lenses. Sub-millisecond calculations. \
-      Panchanga timing × five-fold calendar. Vedic Clock × time-of-day activation. \
-      Human Design × bodygraph mechanics. Gene Keys × Shadow/Gift/Siddhi arc. \
-      Enneagram × nine-point movement. Raaga × 72 Melakarta melodic maps. \
-      Biofield × HRV/EDA/GSR signals. Biorhythm × physical/emotional/intellectual cycles. \
-      Face Reading × physiognomic mapping. Numerology × birth-data number patterns. \
-      Planetary Transits × current sky weather. Vimshottari Dasha × 120-year cycles. \
-      I-Ching × 64-state navigation. Sacred Geometry × mathematical symmetries. \
-      NadaBrahman × acoustic synthesis. Sigil Forge × symbolic geometry, represented twice in the current registry. \
-      Compass Direction × STABILIZE/HEAL/CREATE/MUTATE. \
-      4 × 17 = 68 directional views. One unrepeatable consciousness.",
+      "17 public lenses: 11 native Rust engines and 6 TypeScript lenses. Panchanga, Vedic Clock, Human Design, Gene Keys, Enneagram, Raaga, Biofield, Biorhythm, Face Reading, Numerology, Transits, Vimshottari, I-Ching, Sacred Geometry, NadaBrahman, Sigil Forge and Tarot. Biofield calculates symbolic natal descriptors; NadaBrahman recommends rāgas; Raaga resolves musical ratios and can synthesize a clip when enabled. Biofield Capture and Financial Biosensor are 2 supporting capabilities with separate input contracts. This is the source catalog; availability and result provenance belong to each service.",
     // ENHANCED: Added sub-millisecond spec
     specs: [
-      { label: "Rust Engines", value: "11 — Sub-millisecond" },
-      { label: "TypeScript Lenses", value: "6 — Cross-platform" },
-      { label: "Compass Directions", value: "4 × 17 = 68" },
-      { label: "Calculation Speed", value: "<1ms per synthesis" },
+      {
+        "label": "Rust lenses",
+        "value": "11"
+      },
+      {
+        "label": "TypeScript lenses",
+        "value": "6"
+      },
+      {
+        "label": "Supporting capabilities",
+        "value": "2"
+      },
+      {
+        "label": "Compass directions",
+        "value": "Stabilize · Heal · Create · Mutate"
+      }
     ],
     features: [
-      // ENHANCED: Deepened compass direction explanation
       {
-        title: "The Compass — 4 Directions Across 17 Engines",
-        desc: "STABILIZE for when coherence is the priority. HEAL for when integration is required. \
-          CREATE for when expression wants channels. MUTATE for when the pattern demands reconfiguration. \
-          The system does not prescribe — it orients. You choose the direction.",
+        "title": "Four Directions of Inquiry",
+        "desc": "STABILIZE, HEAL, CREATE and MUTATE frame different intentions for practice. Choose a direction as an invitation to reflection."
       },
       {
-        title: "Autonomous Combination",
-        desc: "Engines self-compose based on your biorhythmic state. No manual configuration required.",
-      },
+        "title": "Explicit Workflows",
+        "desc": "The engine system defines named compositions. Each contributing lens retains its own input requirements, provenance and limitations."
+      }
     ],
     cta: "View Engine Map",
     ctaAction: { type: "scroll", target: "sixteen-engines" },
@@ -256,29 +255,30 @@ export const WINGS: WingData[] = [
     subtitle: "A Story That Reads You Back",
     // ENHANCED: Added 27 chapters, PubMed x Alex Grey, biorhythm-synced delivery
     description:
-      "27 chapters where breath is physics and biorhythms are law. \
-      A sci-fi trilogy at the intersection of PubMed and Alex Grey — \
-      clinical precision rendered with visionary artistry. \
-      Each chapter releases synchronized to your physical, emotional, intellectual, and spiritual cycles. \
-      The story reads you back.",
+      "A three-book narrative spanning 27 chapters, with a separate 12-part companion practice adaptation. Somatic Canticles extends into web, mobile and wearable surfaces. Their release scope and relationship to the books are being reconciled before a new edition is promised.",
     specs: [
-      { label: "Format", value: "Trilogy" },
-      { label: "Medium", value: "Print + Digital" },
-      { label: "Aesthetic", value: "B&W + Gold Foil" },
+      {
+        "label": "Narrative",
+        "value": "3 books · 27 chapters"
+      },
+      {
+        "label": "Companion",
+        "value": "12-part practice adaptation"
+      },
+      {
+        "label": "Editions",
+        "value": "Release scope under review"
+      }
     ],
     features: [
-      // ENHANCED: Renamed and deepened biorhythm synchronization
       {
-        title: "Biorhythm-Synchronized Delivery",
-        desc: "Each chapter unlocks not by calendar date but by your biorhythmic signature. \
-          Physical highs for embodiment chapters. Emotional peaks for relationship arcs. \
-          Intellectual crests for conceptual reveals. Spiritual nodes for integration. \
-          The text meets you where you are — not where a syllabus says you should be.",
+        "title": "Narrative and Practice",
+        "desc": "The trilogy and the companion practice sequence are related bodies of work. Their chapter mapping and delivery rules need an explicit editorial decision."
       },
       {
-        title: "Biorhythm Keys",
-        desc: "Each volume maps to a Kosha layer. The story is the medicine. Reading is the protocol.",
-      },
+        "title": "Nested Surfaces",
+        "desc": "Web and mobile applications, watch faces and wallpapers have separate deliverables and release checks. A website preview does not establish that every surface is released."
+      }
     ],
     cta: "Preview Chapter",
     ctaAction: { type: "external", target: "https://1319.tryambakam.space" },
@@ -295,30 +295,32 @@ export const WINGS: WingData[] = [
     subtitle: "Clarity Over Anxiety",
     // ENHANCED: Added 120-minute decision windows, non-predictive framing
     description:
-      "Your body already knows the timing. The Financial Biosensor surfaces it. \
-      Tattva cycles — 5 elements × 24 phases = 120-minute decision windows. \
-      HRV coherence as buy/sell signal. Weekly foresight that doesn't predict the market — \
-      it predicts your capacity to engage with it. Premium. Scientific. Non-predictive.",
+      "A contemporary decision-reflection composition using Human Design, Gene Keys, Vimshottari, Transits and Biorhythm, with an optional supplied HRV observation. Its outputs include contributor status, coverage, provenance and a reflection prompt. The animated display here uses illustrative values; it is not connected to a sensor or market feed.",
     specs: [
-      { label: "Input", value: "HRV + Tattva" },
-      { label: "Output", value: "Act / Wait Signal" },
-      { label: "Tier", value: "Premium" },
+      {
+        "label": "Inputs",
+        "value": "Five lenses · optional HRV"
+      },
+      {
+        "label": "Output",
+        "value": "Reflection · coverage · provenance"
+      },
+      {
+        "label": "Display",
+        "value": "Illustrative preview"
+      }
     ],
     features: [
-      // ENHANCED: Deepened Tattva cycle explanation with elements
       {
-        title: "Tattva-Cycle Decision Windows",
-        desc: "Akasha → Vayu → Agni → Jala → Prithvi. The five elements cycle every 120 minutes. \
-          Agni Tattva (fire) for decisive action. Jala Tattva (water) for flow-state execution. \
-          Prithvi Tattva (earth) for consolidation. Your HRV signature mapped to elemental timing. \
-          Not market prediction — temporal orientation.",
+        "title": "Contributing Lenses",
+        "desc": "The composition combines declared house-model weights across available contributors. Missing inputs and insufficient coverage must remain visible."
       },
       {
-        title: "Weekly Foresight Dashboard",
-        desc: "7-day rolling coherence forecast. Green windows for action, amber for caution, red for stillness.",
-      },
+        "title": "Optional Observation",
+        "desc": "A supplied HRV observation requires a personal baseline and source context. This page does not collect observations, place trades or predict returns."
+      }
     ],
-    cta: "Access Dashboard",
+    cta: "View Capability Notes",
     ctaAction: { type: "modal", target: "biosensor-dashboard" },
     alt: "Financial Biosensor - Clarity Over Anxiety",
   },
@@ -373,29 +375,37 @@ export const WINGS: WingData[] = [
     subtitle: "Micro-rituals. Macro-transformation.",
     // ENHANCED: Added .init protocol, 90-second threshold
     description:
-      "90 seconds at the threshold — the .init protocol. \
-      Audio as carrier wave. Breath as modulation. Attention as signal. \
-      The engines self-compose based on your biorhythmic signature. \
-      Each protocol is a seed. Attention is water. Time is soil. \
-      The transformation is not promised — it is cultivated.",
+      "The current .init catalog contains 16 micro-ritual entries across four spins. Entry covers 1–4, Cultivation 5–9, Integration 10–13 and Independence 14–16. Attention connects the domains of practice: physical spin and direction, polarity in thought, and the relationship between them. Each practice still needs its complete recipe and completion criteria.",
     // ENHANCED: Added .init threshold spec
     specs: [
-      { label: "Duration", value: "90 sec — 21 min" },
-      { label: "Threshold", value: ".init protocol" },
-      { label: "Modality", value: "Audio × Breath × Attention" },
-      { label: "Composition", value: "Auto-engine synthesis" },
+      {
+        "label": "Catalog",
+        "value": "16 entries"
+      },
+      {
+        "label": "Entry / Cultivation",
+        "value": "1–4 / 5–9"
+      },
+      {
+        "label": "Integration / Independence",
+        "value": "10–13 / 14–16"
+      },
+      {
+        "label": "Current surface",
+        "value": "Catalog preview"
+      }
     ],
     features: [
       {
-        title: "Engine Auto-Composition",
-        desc: "Protocols dynamically select which engines to activate based on your current biorhythmic signature.",
+        "title": "Nested Practice",
+        "desc": "Chirality is applied in the relevant domain: physical spin and left/right action, polarity in thought, and attentive awareness of both. Individual recipes must specify how to practice it."
       },
       {
-        title: "Progressive Unlocking",
-        desc: "Each completed cycle reveals the next layer. The system deepens as you deepen.",
-      },
+        "title": "Catalog and Runner",
+        "desc": "Titles, purposes and elements are available in the current catalog. A guided runner, saved progress and automatic engine selection are separate deliverables."
+      }
     ],
-    cta: "Begin Protocol",
+    cta: "View Protocol Scope",
     ctaAction: { type: "modal", target: "protocol-launcher" },
     alt: "Initiation Protocols - Micro-rituals",
   },
@@ -410,11 +420,7 @@ export const WINGS: WingData[] = [
     subtitle: "The Hunt Never Ends",
     // ENHANCED: Added "next right question", simultaneous coordinates framing
     description:
-      "The treasure is not the answer — it is the next right question. \
-      Dharma (purpose), Artha (prosperity), Kama (pleasure), Moksha (liberation). \
-      Not sequential stages. Simultaneous coordinates. \
-      The compass points inward. The map redraws itself as you walk. \
-      This is the architecture of unending inquiry.",
+      "The inquiry continues through Dharma (purpose), Artha (resources), Kama (engagement) and Moksha (release). These are simultaneous coordinates for commentary and reflection. The original Bitcoin wallet puzzle is parked; no wallet reward or seed-phrase hunt is active.",
     specs: [
       { label: "Quadrant I", value: "Dharma" },
       { label: "Quadrant II", value: "Artha" },
@@ -422,19 +428,16 @@ export const WINGS: WingData[] = [
     ],
     features: [
       {
-        title: "Recursive Discovery",
-        desc: "Each answer births a deeper question. The treasure map redraws itself as you walk.",
+        "title": "Retained Commentaries",
+        "desc": "Develop the philosophical commentaries and their relationship to the wider offerings. Each commentary needs a source, editorial state and publication destination."
       },
-      // ENHANCED: Deepened Purushartha explanation
       {
-        title: "Purushartha as Coordinate System",
-        desc: "The four aims of human life — not as ladder but as compass. \
-          Dharma as orientation. Artha as resource. Kama as engagement. Moksha as release. \
-          Each quadrant contains the others. The hunt never ends because the territory is infinite.",
-      },
+        "title": "Parked Wallet Puzzle",
+        "desc": "The original hidden-seed treasure mechanic remains historical context. It is outside the current offering."
+      }
     ],
-    cta: "Start the Hunt",
-    ctaAction: { type: "external", target: "https://18765.tryambakam.space" },
+    cta: "Explore the Inquiry",
+    ctaAction: {"type": "modal", "target": "inquiry-notes"},
     alt: "Infinite Treasure - The Hunt Never Ends",
   },
 
@@ -448,29 +451,32 @@ export const WINGS: WingData[] = [
     subtitle: "Alchemy You Can Touch",
     // ENHANCED: Added Nakshatra-informed, specific engine-product mappings
     description:
-       "Engine-informed tinctures. Biorhythm-timed dosing. \
-       Lion's Mane for Panchanga timing. Reishi for Biofield mapping. \
-       Frankincense for Sacred Geometry. Each product is an engine in physical form — \
-       bioalchemy you can touch, ritual you can inhabit.",
+      "Bioalchemy is consultation-led. Retail collections require separate qualification of their formulas or specifications, intended use, provenance and availability. The six catalog concepts below are an inventory of proposed offerings. Kopina is a loincloth-inspired foundational garment with its own product and waitlist brief.",
     specs: [
-      { label: "Category", value: "Wellness" },
-      { label: "Range", value: "12 Products" },
-      { label: "Tier", value: "Luxury" },
+      {
+        "label": "Service",
+        "value": "Consultation-led Bioalchemy"
+      },
+      {
+        "label": "Catalog",
+        "value": "6 concepts"
+      },
+      {
+        "label": "Retail status",
+        "value": "Qualification pending"
+      }
     ],
     features: [
-      // ENHANCED: Deepened engine-product mapping with bioelectric rationale
       {
-        title: "17 Engines × Physical Form",
-        desc: "Lion's Mane — neuroplasticity for Panchanga timing practice. Reishi — adaptogenic calm for Biofield mapping. \
-          Frankincense — contemplative focus for Sacred Geometry. Each product is keyed to a registry-backed engine \
-          and its bioelectric signature. The protocol specifies the pairing. Your body confirms it.",
+        "title": "Consultation-led Preparations",
+        "desc": "Preparation choices belong to the consultation scope. A catalog image does not establish a qualified formula, suitability, stock or price."
       },
       {
-        title: "Ritual Integration",
-        desc: "Products designed to pair with initiation protocols. Physical alchemy meets digital architecture.",
-      },
+        "title": "Separately Qualified Retail",
+        "desc": "Each retail collection needs its own product specification and acceptance. Kopina also needs its garment specification and first-waitlist decisions."
+      }
     ],
-    cta: "Browse Collection",
+    cta: "View Offer Status",
     ctaAction: { type: "modal", target: "product-grid" },
     alt: "The Apothecary - Alchemy You Can Touch",
   },
@@ -508,7 +514,7 @@ export const WINGS: WingData[] = [
       },
     ],
     cta: "Understand the Rule",
-    ctaAction: { type: "external", target: "https://18765.tryambakam.space" },
+    ctaAction: { type: "external", target: "https://synchronocities.tryambakam.space" },
     alt: "The First Rule - Where Consciousness Begins",
   },
 
@@ -545,7 +551,7 @@ export const WINGS: WingData[] = [
           The witness observes the recursion. The recursion transforms the witness.",
       },
     ],
-    cta: "Enter the Noesis",
+    cta: "View Access Notes",
     ctaAction: { type: "modal", target: "access-points" },
     alt: "Begin Journey - The Noesis Awaits",
   },

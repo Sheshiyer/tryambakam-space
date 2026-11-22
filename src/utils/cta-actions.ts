@@ -12,20 +12,24 @@ export const CTA_MODAL_CONTENT = {
     body: "Begin with a 90-second breath check, then choose the engine lens that best matches your current state.",
   },
   "biosensor-dashboard": {
-    title: "Biosensor Dashboard",
-    body: "A local preview of the clarity-over-anxiety dashboard: HRV readiness, timing windows, and act-or-wait guidance.",
+    title: "Financial Biosensor — Capability Notes",
+    body: "A source-defined composition of five lenses with optional supplied HRV. This page uses illustrative values and does not connect to a sensor or market feed. Product access and input qualification remain under review.",
   },
   "agents-detail": {
     title: "Witness Agents",
     body: "Pichet holds the container. Aletheos surfaces what is concealed. The pair turns structure and flow into practice.",
   },
   "protocol-launcher": {
-    title: "Protocol Launcher",
-    body: "Select a short initiation protocol, pair it with breath and attention, and let the system orient the next practice step.",
+    title: "Protocol Scope",
+    body: "The catalog has 16 entries: Entry 1–4, Cultivation 5–9, Integration 10–13 and Independence 14–16. Full practice recipes and a guided progression runner are separate deliverables. This note does not start a protocol.",
   },
   "product-grid": {
-    title: "Apothecary Collection",
-    body: "A local preview of the physical ritual layer: botanicals, oils, and field objects mapped to verified engine entries.",
+    title: "Offer Status",
+    body: "Bioalchemy is consultation-led, with separately qualified retail collections. The six catalog concepts do not establish stock, prices or availability. Kopina is a loincloth-inspired foundational garment; its first waitlist is intended for Generators and Manifesting Generators. No reservation is created here.",
+  },
+  "inquiry-notes": {
+    title: "The Retained Inquiry",
+    body: "Commentary on Dharma, Artha, Kama and Moksha continues. The original Bitcoin wallet puzzle is parked. No wallet access or reward is offered here; the next deliverable is an editorial map of the commentaries.",
   },
   "access-points": {
     title: "Access Points",

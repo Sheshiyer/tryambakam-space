@@ -693,3 +693,16 @@
     font-size: 0.8rem;
   }
 }
+
+/* Neutral copy fallback for the garment while product imagery is unresolved. */
+.imageFallback {
+  display: grid;
+  place-content: center;
+  height: 100%;
+  margin: 0;
+  padding: 1rem;
+  text-align: center;
+  color: var(--color-muted-silver);
+  font-size: 0.85rem;
+  line-height: 1.6;
+}

@@ -81,19 +81,24 @@ export function ApothecaryTemplate({ wing, imageUrl, onClose }: Props) {
 
         {/* Product Shelf — Ritual Objects */}
         <section className={styles.productGrid}>
-          <h2 className={styles.shelfTitle}>RITUAL OBJECTS</h2>
+          <h2 className={styles.shelfTitle}>OFFERING CONCEPTS</h2>
+          <p className={styles.productDesc}>Six catalog concepts. Bioalchemy is consultation-led; retail collections require separate qualification. These records do not establish stock, prices or a launch date.</p>
           <div className={styles.shelf}>
             {PRODUCTS.map((product) => (
               <button type="button" key={product.id} className={styles.productCard} onClick={() => setSelectedProduct(product)}>
                 <div className={styles.productImageWrap}>
-                  <ProgressiveImage src={product.imageUrl} alt={product.category} className={styles.productImage} />
+                  {product.imageUrl ? (
+                    <ProgressiveImage src={product.imageUrl} alt={`${product.category} concept study`} className={styles.productImage} />
+                  ) : (
+                    <p className={styles.imageFallback}>Kopina · foundational garment<br />Product imagery pending</p>
+                  )}
                 </div>
                 <span className={styles.productEngine}>{product.engineConnection.split("—")[0].trim()}</span>
                 <h3 className={styles.productName}>{product.category}</h3>
                 <p className={styles.productDesc}>{product.description}</p>
                 <div className={styles.productMeta}>
                   <span>{product.materials}</span>
-                  <span className={styles.productPrice}>{product.priceRange}</span>
+                  <span className={styles.productPrice}>{product.availability}</span>
                 </div>
               </button>
             ))}
@@ -117,16 +122,21 @@ export function ApothecaryTemplate({ wing, imageUrl, onClose }: Props) {
         {selectedProduct && (
           <div className={styles.productModal}>
             <div className={styles.productModalImageWrap}>
-              <ProgressiveImage src={selectedProduct.imageUrl} alt={selectedProduct.category} className={styles.productModalImage} />
+              {selectedProduct.imageUrl ? (
+                <ProgressiveImage src={selectedProduct.imageUrl} alt={`${selectedProduct.category} concept study`} className={styles.productModalImage} />
+              ) : (
+                <p className={styles.imageFallback}>Kopina · foundational garment<br />Product imagery pending</p>
+              )}
             </div>
             <div className={styles.productEngineTag}>{selectedProduct.engineConnection}</div>
             <p>{selectedProduct.description}</p>
-            <h3>Materials</h3>
+            <p>{selectedProduct.imageUrl ? "Concept imagery; final product appearance is unconfirmed." : "Garment imagery is pending specification review."}</p>
+            <h3>Specification status</h3>
             <p>{selectedProduct.materials}</p>
-            <h3>Investment</h3>
-            <p className={styles.priceDisplay}>{selectedProduct.priceRange}</p>
+            <h3>Availability</h3>
+            <p className={styles.priceDisplay}>{selectedProduct.availability}</p>
             <button type="button" className={styles.reserveBtn} onClick={() => setSelectedProduct(null)}>
-              COMING SOON — RESERVE
+              CLOSE DETAILS
             </button>
           </div>
         )}

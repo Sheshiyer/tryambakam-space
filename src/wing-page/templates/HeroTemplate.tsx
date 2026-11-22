@@ -50,7 +50,7 @@ export function HeroTemplate({ wing, imageUrl, onClose }: Props) {
         </div>
         <div className={styles.navLinks}>
           <button type="button" onClick={() => setShowDonation(true)} className={styles.navLink}>
-            Observe Void
+            Offerings
           </button>
           <button type="button" className={styles.navLink} onClick={onClose}>
             The Noesis
@@ -156,49 +156,47 @@ export function HeroTemplate({ wing, imageUrl, onClose }: Props) {
       </section>
 
       {/* Donation / Investment in Sovereignty Modal */}
-      <Modal open={showDonation} onClose={() => setShowDonation(false)} title="INVESTMENT IN SOVEREIGNTY" maxWidth={600}>
+      <Modal open={showDonation} onClose={() => setShowDonation(false)} title="OFFERING OVERVIEW" maxWidth={600}>
         <div className={styles.donationModal}>
-          <h2 className={styles.donationHeadline}>Pay What This Is Worth to Your Becoming</h2>
+          <h2 className={styles.donationHeadline}>Explore the Offerings</h2>
 
           <p className={styles.donationBody}>
-            Tryambakam Noesis is free to enter. Investment reflects commitment&nbsp;&mdash; not to the system, but to your own
-            authorship.
+            Each offering has its own scope and availability. This page introduces the current projects.
           </p>
 
           <p className={styles.donationPhilosophy}>
-            Not Subscription. Not Purchase. Not Payment. This is investment in your own sovereignty.
+            Product details and access are confirmed separately for each offering.
           </p>
 
           <div className={styles.tierGrid}>
             <div className={styles.tierCard}>
-              <span className={styles.tierName}>Free Tier</span>
-              <span className={styles.tierPrice}>$0</span>
+              <span className={styles.tierName}>Digital tools</span>
+              <span className={styles.tierPrice}>17 lenses</span>
               <span className={styles.tierDesc}>
-                All digital access&nbsp;&mdash; 16&nbsp;engines, Somatic Canticles, .init&nbsp;Protocols,
-                The&nbsp;Plumber&nbsp;&mdash; permanently available at no cost.
+                The source catalog contains 17 public lenses and 2 supporting capabilities. Access depends on the service.
               </span>
             </div>
 
             <div className={styles.tierCard}>
-              <span className={styles.tierName}>Sustaining</span>
-              <span className={styles.tierPrice}>$10 – $50 / mo</span>
-              <span className={styles.tierDesc}>Covers operational infrastructure. Keeps the system sovereign and ad-free.</span>
+              <span className={styles.tierName}>Support</span>
+              <span className={styles.tierPrice}>Details pending</span>
+              <span className={styles.tierDesc}>A support offering has not been confirmed on this page.</span>
             </div>
 
             <div className={styles.tierCard}>
-              <span className={styles.tierName}>Physical Products</span>
-              <span className={styles.tierPrice}>Varies</span>
-              <span className={styles.tierDesc}>Material costs are real. Bronze, leather, sacred blends.</span>
+              <span className={styles.tierName}>Bioalchemy</span>
+              <span className={styles.tierPrice}>Consultation-led</span>
+              <span className={styles.tierDesc}>Retail collections require separate qualification. Catalog concepts do not establish stock or prices.</span>
             </div>
 
             <div className={styles.tierCard}>
               <span className={styles.tierName}>Mentorship</span>
-              <span className={styles.tierPrice}>Application</span>
-              <span className={styles.tierDesc}>Time is finite. 5–10&nbsp;slots. Application required.</span>
+              <span className={styles.tierPrice}>Scope under review</span>
+              <span className={styles.tierDesc}>Consultation and mentorship scope, capacity and access need their own offer brief.</span>
             </div>
           </div>
 
-          <p className={styles.donationClosing}>You know what this is worth. Honor that knowing.</p>
+          <p className={styles.donationClosing}>Review the individual offering before choosing a next step.</p>
 
           <button type="button" className={styles.donationClose} onClick={() => setShowDonation(false)}>
             Close

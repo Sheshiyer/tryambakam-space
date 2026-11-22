@@ -116,8 +116,8 @@ export function EngineMatrixTemplate({ wing, imageUrl, onClose }: Props) {
           <h2 className={styles.pageSubtitle}>:: {wing.subtitle}</h2>
 
           <div className={styles.cliReadout}>
-            <div className={styles.cliLine}>&gt; initializing 17 symbolic-computational lenses...</div>
-            <div className={styles.cliLine}>&gt; mapping 68 directional views — 17 engines × 4 compass directions</div>
+            <div className={styles.cliLine}>&gt; catalog: 17 public lenses + 2 supporting capabilities</div>
+            <div className={styles.cliLine}>&gt; four directions of inquiry: stabilize, heal, create, mutate</div>
             <div className={styles.cliLine}>&gt; {wing.description}</div>
           </div>
 
@@ -133,7 +133,7 @@ export function EngineMatrixTemplate({ wing, imageUrl, onClose }: Props) {
 
           <div className={styles.dynamicFeatures}>
             <div className={styles.specHeader} style={{ marginTop: "40px" }}>
-              ACTIVE_LOGS
+              CATALOG_NOTES
             </div>
             {wing.features.map((f) => (
               <div key={f.title} className={styles.cliBlock}>
