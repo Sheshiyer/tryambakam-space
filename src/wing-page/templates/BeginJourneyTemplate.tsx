@@ -112,7 +112,7 @@ export function BeginJourneyTemplate({ wing, imageUrl, onClose }: Props) {
                 <span className={styles.accessDesc}>27-chapter biorhythm-synchronized fiction</span>
               </a>
               <a href="https://noesis.tryambakam.space" target="_blank" rel="noopener noreferrer" className={styles.accessCard}>
-                <span className={styles.accessIcon}>>_</span>
+                <span className={styles.accessIcon}>&gt;_</span>
                 <span className={styles.accessName}>Noesis TUI</span>
                 <span className={styles.accessDesc}>Terminal consciousness architecture</span>
               </a>
