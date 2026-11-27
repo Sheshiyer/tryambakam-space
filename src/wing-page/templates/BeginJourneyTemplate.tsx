@@ -103,8 +103,8 @@ export function BeginJourneyTemplate({ wing, imageUrl, onClose }: Props) {
             <div className={styles.accessGrid}>
               <a href="/#sixteen-engines" className={styles.accessCard}>
                 <span className={styles.accessIcon}>⌘</span>
-                <span className={styles.accessName}>Seventeen Engines</span>
-                <span className={styles.accessDesc}>17 symbolic-computational lenses</span>
+                <span className={styles.accessName}>15+ Engines</span>
+                <span className={styles.accessDesc}>15+ engines</span>
               </a>
               <a href="https://1319.tryambakam.space" target="_blank" rel="noopener noreferrer" className={styles.accessCard}>
                 <span className={styles.accessIcon}>📖</span>
@@ -112,7 +112,7 @@ export function BeginJourneyTemplate({ wing, imageUrl, onClose }: Props) {
                 <span className={styles.accessDesc}>27-chapter biorhythm-synchronized fiction</span>
               </a>
               <a href="https://noesis.tryambakam.space" target="_blank" rel="noopener noreferrer" className={styles.accessCard}>
-                <span className={styles.accessIcon}>&gt;_</span>
+                <span className={styles.accessIcon}>>_</span>
                 <span className={styles.accessName}>Noesis TUI</span>
                 <span className={styles.accessDesc}>Terminal consciousness architecture</span>
               </a>
