@@ -54,13 +54,13 @@ export const WINGS: WingData[] = [
     subtitle: "Self-Generating Code Well",
     // ENHANCED: Added The Quine principle, "optimized everything except the optimizer" hook
     description:
-      "You have optimized everything except the optimizer. Seventeen engines. One unrepeatable consciousness. \
+      "You have optimized everything except the optimizer. 15+ engines. One unrepeatable consciousness. \
       Tryambakam Noesis trains you to author your own meaning — through symbolic-computational engines \
       governed by Kha-Ba-La, grounded in the body, designed for your independence. \
       The system succeeds when you no longer need it.",
     specs: [
       { label: "Framework", value: "Kha-Ba-La" },
-      { label: "Engines", value: "17 Active" },
+      { label: "Engines", value: "15+ Active" },
       { label: "Compass Views", value: "4 × 17 = 68" },
     ],
     features: [
@@ -460,7 +460,7 @@ export const WINGS: WingData[] = [
     features: [
       // ENHANCED: Deepened engine-product mapping with bioelectric rationale
       {
-        title: "17 Engines × Physical Form",
+        title: "15+ Engines × Physical Form",
         desc: "Lion's Mane — neuroplasticity for Panchanga timing practice. Reishi — adaptogenic calm for Biofield mapping. \
           Frankincense — contemplative focus for Sacred Geometry. Each product is keyed to a registry-backed engine \
           and its bioelectric signature. The protocol specifies the pairing. Your body confirms it.",
