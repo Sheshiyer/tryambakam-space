@@ -126,7 +126,7 @@ export function TerminalEgg() {
               {copied ? "COPIED ✓" : "COPY API KEY"}
             </button>
             <div className={styles.apiHint}>
-              Use this key at <span className={styles.apiUrl}>/#sixteen-engines</span> to consult all 17 engines.
+              Use this key at <span className={styles.apiUrl}>/#sixteen-engines</span> to consult all 15+ engines.
             </div>
             <div className={styles.apiHint}>Press ESC to close.</div>
           </div>

@@ -45,7 +45,7 @@ Systems-theory concept: the system creates conditions for its own transcendence.
 | 01 | Witness Yourself | "The Observer Pattern" | Purusha Witness, self-observation |
 | 02 | Self Integration | "Regenerative Intelligence Field" | HRV coherence, 0.1 Hz protocol |
 | 03 | Three Pillars | "The Elemental Trinity" | Vedic × Western × Sonic synthesis |
-| 04 | Sixteen Engines | "The Computational Core" | 11 Rust + 5 TypeScript engines |
+| 04 | 15+ Engines | "The Computational Core" | 11 Rust + 5 TypeScript engines |
 | 05 | Somatic Canticles | "A Story That Reads You Back" | 27-chapter interactive trilogy |
 | 06 | Financial Biosensor | "Clarity Over Anxiety" | Tattva cycles, 120-min windows |
 | 07 | Witness Agents | "Structure & Flow" | Pichet & Aletheos AI agents |
@@ -92,7 +92,7 @@ public/             # Static assets
 - **Precision**: Technical accuracy matters—use correct terminology
 - **Invitation over instruction**: Guide, don't command
 - **Minimal ornamentation**: Let the architecture speak
-- **Symbol-first**: Numbers carry meaning (13 wings, 16 engines, 5 tattvas, etc.)
+- **Symbol-first**: Numbers carry meaning (13 wings, 15+ engines, 5 tattvas, etc.)
 
 ### Terminology Conventions
 - "Wing" not "Section" or "Page"
