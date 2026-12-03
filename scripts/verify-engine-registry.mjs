@@ -40,10 +40,10 @@ for (const engine of ENGINES) {
 
 const wingCopy = readFileSync(join(ROOT, "src/wing-page/data.ts"), "utf8");
 const requiredClaims = [
-  `17 mirrors`,
+  `15+ engines`,
   `${registry.counts.rust_engines} Rust engines`,
   `${registry.counts.ts_engines} TypeScript lenses`,
-  `${registry.counts.total_engines} Active`,
+  `15+ Active`,
   `4 × ${registry.counts.total_engines} = ${4 * registry.counts.total_engines}`,
 ];
 

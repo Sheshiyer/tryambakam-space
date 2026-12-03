@@ -54,13 +54,13 @@ export const WINGS: WingData[] = [
     subtitle: "Self-Generating Code Well",
     // ENHANCED: Added The Quine principle, "optimized everything except the optimizer" hook
     description:
-      "You have optimized everything except the optimizer. Seventeen engines. One unrepeatable consciousness. \
+      "You have optimized everything except the optimizer. 15+ engines. One unrepeatable consciousness. \
       Tryambakam Noesis trains you to author your own meaning — through symbolic-computational engines \
       governed by Kha-Ba-La, grounded in the body, designed for your independence. \
       The system succeeds when you no longer need it.",
     specs: [
       { label: "Framework", value: "Kha-Ba-La" },
-      { label: "Engines", value: "17 Active" },
+      { label: "Engines", value: "15+ Active" },
       { label: "Compass Views", value: "4 × 17 = 68" },
     ],
     features: [
@@ -206,11 +206,11 @@ export const WINGS: WingData[] = [
   {
     slug: "sixteen-engines",
     number: "04",
-    title: "Seventeen\nEngines",
+    title: "15+\nEngines",
     subtitle: "The Computational Core",
     // ENHANCED: Listed ALL 17 engines by name with technical specs
     description:
-      "17 mirrors. 11 Rust engines. 6 TypeScript lenses. Sub-millisecond calculations. \
+      "15+ engines. 11 Rust engines. 6 TypeScript lenses. Sub-millisecond calculations. \
       Panchanga timing × five-fold calendar. Vedic Clock × time-of-day activation. \
       Human Design × bodygraph mechanics. Gene Keys × Shadow/Gift/Siddhi arc. \
       Enneagram × nine-point movement. Raaga × 72 Melakarta melodic maps. \
@@ -231,7 +231,7 @@ export const WINGS: WingData[] = [
     features: [
       // ENHANCED: Deepened compass direction explanation
       {
-        title: "The Compass — 4 Directions Across 17 Engines",
+        title: "The Compass — 4 Directions Across 15+ Engines",
         desc: "STABILIZE for when coherence is the priority. HEAL for when integration is required. \
           CREATE for when expression wants channels. MUTATE for when the pattern demands reconfiguration. \
           The system does not prescribe — it orients. You choose the direction.",
@@ -243,7 +243,7 @@ export const WINGS: WingData[] = [
     ],
     cta: "View Engine Map",
     ctaAction: { type: "scroll", target: "sixteen-engines" },
-    alt: "Seventeen Engines - The Computational Core",
+    alt: "15+ Engines - The Computational Core",
   },
 
   // ==========================================================================
@@ -460,7 +460,7 @@ export const WINGS: WingData[] = [
     features: [
       // ENHANCED: Deepened engine-product mapping with bioelectric rationale
       {
-        title: "17 Engines × Physical Form",
+        title: "15+ Engines × Physical Form",
         desc: "Lion's Mane — neuroplasticity for Panchanga timing practice. Reishi — adaptogenic calm for Biofield mapping. \
           Frankincense — contemplative focus for Sacred Geometry. Each product is keyed to a registry-backed engine \
           and its bioelectric signature. The protocol specifies the pairing. Your body confirms it.",

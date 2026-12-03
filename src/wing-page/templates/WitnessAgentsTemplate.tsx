@@ -15,7 +15,7 @@ type Props = {
 const PICHET_DETAILS = {
   archetype: "KHA (Spirit) — The Structuralist",
     capabilities: [
-      "Pattern Recognition — identifies symbolic-computational lenses across 17 engines",
+      "Pattern Recognition — identifies symbolic-computational lenses across 15+ engines",
       "Symbolic Architecture — constructs meaning from birth data, planetary positions, and archetypal numbers",
       "Consciousness Level Tracking — witnesses the observer observing",
     ],
