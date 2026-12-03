@@ -206,11 +206,11 @@ export const WINGS: WingData[] = [
   {
     slug: "sixteen-engines",
     number: "04",
-    title: "Seventeen\nEngines",
+    title: "15+\nEngines",
     subtitle: "The Computational Core",
     // ENHANCED: Listed ALL 17 engines by name with technical specs
     description:
-      "17 mirrors. 11 Rust engines. 6 TypeScript lenses. Sub-millisecond calculations. \
+      "15+ engines. 11 Rust engines. 6 TypeScript lenses. Sub-millisecond calculations. \
       Panchanga timing × five-fold calendar. Vedic Clock × time-of-day activation. \
       Human Design × bodygraph mechanics. Gene Keys × Shadow/Gift/Siddhi arc. \
       Enneagram × nine-point movement. Raaga × 72 Melakarta melodic maps. \
@@ -231,7 +231,7 @@ export const WINGS: WingData[] = [
     features: [
       // ENHANCED: Deepened compass direction explanation
       {
-        title: "The Compass — 4 Directions Across 17 Engines",
+        title: "The Compass — 4 Directions Across 15+ Engines",
         desc: "STABILIZE for when coherence is the priority. HEAL for when integration is required. \
           CREATE for when expression wants channels. MUTATE for when the pattern demands reconfiguration. \
           The system does not prescribe — it orients. You choose the direction.",
@@ -243,7 +243,7 @@ export const WINGS: WingData[] = [
     ],
     cta: "View Engine Map",
     ctaAction: { type: "scroll", target: "sixteen-engines" },
-    alt: "Seventeen Engines - The Computational Core",
+    alt: "15+ Engines - The Computational Core",
   },
 
   // ==========================================================================

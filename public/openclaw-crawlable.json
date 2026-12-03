@@ -33,9 +33,9 @@
         "index": 1,
         "slug": "sixteen-engines",
         "number": "01",
-        "title": "Seventeen Engines",
+        "title": "15+ Engines",
         "subtitle": "The Computational Core",
-        "theme": "17 canonical engines in a 4×4 grid plus bridge cell with compass directions (STABILIZE/HEAL/CREATE/MUTATE)",
+        "theme": "15+ engines in a 4×4 grid plus bridge cell with compass directions (STABILIZE/HEAL/CREATE/MUTATE)",
         "compass_direction": "ALL",
         "kha_ba_la": "Kha (Spirit)",
         "cta": "View Engine Map"

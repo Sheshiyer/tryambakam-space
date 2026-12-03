@@ -116,9 +116,9 @@ export function EngineMatrixTemplate({ wing, imageUrl, onClose }: Props) {
           <h2 className={styles.pageSubtitle}>:: {wing.subtitle}</h2>
 
           <div className={styles.cliReadout}>
-            <div className={styles.cliLine}>&gt; initializing 17 symbolic-computational lenses...</div>
-            <div className={styles.cliLine}>&gt; mapping 68 directional views — 17 engines × 4 compass directions</div>
-            <div className={styles.cliLine}>&gt; {wing.description}</div>
+            <div className={styles.cliLine}>&amp;gt; initializing 15+ engines...</div>
+            <div className={styles.cliLine}>&amp;gt; mapping 68 directional views — 17 engines × 4 compass directions</div>
+            <div className={styles.cliLine}>&amp;gt; {wing.description}</div>
           </div>
 
           <div className={styles.specTable}>
@@ -159,7 +159,7 @@ export function EngineMatrixTemplate({ wing, imageUrl, onClose }: Props) {
             <h3>Kosha Layer</h3>
             <p>{selectedEngine.koshaLayer}</p>
             <a href="/#sixteen-engines" className={styles.selemeneLink}>
-              View all 17 engines →
+              View all 15+ engines →
             </a>
           </div>
         )}
