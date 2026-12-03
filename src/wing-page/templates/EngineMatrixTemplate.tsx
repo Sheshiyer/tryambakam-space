@@ -116,9 +116,9 @@ export function EngineMatrixTemplate({ wing, imageUrl, onClose }: Props) {
           <h2 className={styles.pageSubtitle}>:: {wing.subtitle}</h2>
 
           <div className={styles.cliReadout}>
-            <div className={styles.cliLine}>&amp;gt; initializing 15+ engines...</div>
-            <div className={styles.cliLine}>&amp;gt; mapping 68 directional views — 17 engines × 4 compass directions</div>
-            <div className={styles.cliLine}>&amp;gt; {wing.description}</div>
+            <div className={styles.cliLine}>> initializing 15+ engines...</div>
+            <div className={styles.cliLine}>> mapping 68 directional views — 17 engines × 4 compass directions</div>
+            <div className={styles.cliLine}>> {wing.description}</div>
           </div>
 
           <div className={styles.specTable}>
