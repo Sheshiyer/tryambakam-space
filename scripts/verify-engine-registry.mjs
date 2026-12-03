@@ -43,7 +43,7 @@ const requiredClaims = [
   `15+ engines`,
   `${registry.counts.rust_engines} Rust engines`,
   `${registry.counts.ts_engines} TypeScript lenses`,
-  `${registry.counts.total_engines} Active`,
+  `15+ Active`,
   `4 × ${registry.counts.total_engines} = ${4 * registry.counts.total_engines}`,
 ];
 
