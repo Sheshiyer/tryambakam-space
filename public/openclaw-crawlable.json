@@ -6,7 +6,7 @@
     "brand": "Tryambakam Noesis",
     "tagline": "Self-Consciousness as Technology",
     "description": "13-wing interactive consciousness architecture exploring self-consciousness through symbolic-computational engines, Kha-Ba-La framework, and embodied practice.",
-    "url": "https://tryambakams.space",
+    "url": "https://www.tryambakam.space",
     "language": "en",
     "locale": "en_US",
     "authors": ["Tryambakam Collective"],
@@ -536,7 +536,7 @@
       "witness agents",
       "Tryambakam"
     ],
-    "og_image": "https://tryambakams.space/images/og/tryambakam-noesis-og.png",
+    "og_image": "https://www.tryambakam.space/images/og/tryambakam-noesis-og.png",
     "twitter_card": "summary_large_image"
   },
   "api": {

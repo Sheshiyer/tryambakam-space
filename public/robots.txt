@@ -4,4 +4,4 @@ Allow: /llms.txt
 Allow: /openclaw-crawlable.json
 Disallow: /artifacts/
 
-Sitemap: https://tryambakams.space/sitemap.xml
+Sitemap: https://www.tryambakam.space/sitemap.xml
