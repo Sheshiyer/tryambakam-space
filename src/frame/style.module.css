@@ -140,7 +140,7 @@
 .frame__title {
   font-family: "Panchang", sans-serif;
   font-size: clamp(2.5rem, 9vw, 7rem);
-  font-weight: 800;
+  font-weight: 600;
   line-height: 0.88;
   margin: 0;
   color: #f0ede3;
