@@ -1,0 +1,18 @@
+Field mark used by the public front door.
+
+Source repository: Sheshiyer/noesis-daily
+Source path: public/img/trinity-hex.jpg
+Source commit: 9456fece1d92e0e761dfee2e5a302163fac1bf78
+Also listed in that repo as img/trinity-hex.jpg in reference/assets.json
+sha256: f91a38d96f29efb1c801362067e616f8f58fbb9c42c6f3c53a019b778a227f51
+bytes: 118723
+pixel size: 720×720 JPEG
+
+Copied 7 Dec 2026. This file is the render. The favicon, apple-touch, and android-chrome icons are resized from this JPEG only.
+
+The Selemene-engine design system names the brand-mark slot cover-trinity-hex and a file mark__trinity-hex.png. That PNG was not in the reachable Selemene-engine tree, so this noesis-daily render is the file in use.
+
+Original compass-and-lotus files stay in the repo:
+- public/logo/**/Asset 6 and Asset 7 (and the rest of public/logo)
+- public/selemene/assets/tryambakam-sigil.svg
+- public/logo/legacy-compass-lotus/ (copies of the previous favicon and touch icons)

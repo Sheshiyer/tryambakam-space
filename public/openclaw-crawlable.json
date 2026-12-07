@@ -33,9 +33,9 @@
         "index": 1,
         "slug": "sixteen-engines",
         "number": "01",
-        "title": "15+ Engines",
+        "title": "17 Public Engines",
         "subtitle": "The Computational Core",
-        "theme": "15+ engines in a 4×4 grid plus bridge cell with compass directions (STABILIZE/HEAL/CREATE/MUTATE)",
+        "theme": "17 public engines in a 4×4 grid plus bridge cell with compass directions (STABILIZE/HEAL/CREATE/MUTATE)",
         "compass_direction": "ALL",
         "kha_ba_la": "Kha (Spirit)",
         "cta": "View Engine Map"
@@ -171,13 +171,13 @@
         "type": "landing",
         "headline": "Tryambakam Noesis",
         "subheadline": "Self-Generating Code Well",
-        "key_message": "You have optimized everything except the optimizer. 15+ engines. One unrepeatable consciousness.",
+        "key_message": "You have optimized everything except the optimizer. 17 public engines. One unrepeatable consciousness.",
         "elements": ["sacred_geometry_backdrop", "donation_modal", "wing_navigation"]
       },
       {
         "id": "engine_matrix",
         "type": "grid",
-        "headline": "15+ Engines",
+        "headline": "17 Public Engines",
         "subheadline": "The Computational Core",
         "key_message": "4 × 17 = 68 directional views. One unrepeatable consciousness.",
         "elements": ["4x4_grid", "compass_directions", "engine_cards", "kosha_mapping"]
@@ -284,7 +284,7 @@
         "name": "Kha-Ba-La Framework",
         "description": "Triadic consciousness architecture: Kha (Spirit/Witness), Ba (Body/Field), La (Inertia/Resistance)",
         "origin": "Sanskrit-Egyptian synthesis",
-        "application": "Structural foundation for all 15+ engines"
+        "application": "Structural foundation for all 17 public engines"
       },
       {
         "name": "Purusha Witness",
@@ -293,7 +293,7 @@
         "key_insight": "The witness is not the thought. The witness is not the emotion."
       },
       {
-        "name": "15+ Symbolic-Computational Engines",
+        "name": "17 Public Symbolic-Computational Engines",
         "description": "11 Rust engines (sub-millisecond) + 6 TypeScript lenses (cross-platform) = 68 directional views",
         "categories": ["Rust Core", "TS Bridge"],
         "compass": ["STABILIZE", "HEAL", "CREATE", "MUTATE"]
@@ -515,7 +515,7 @@
   },
   "seo": {
     "title": "Tryambakam Noesis — Self-Consciousness as Technology",
-    "description": "13-wing interactive consciousness architecture. 15+ symbolic-computational engines. Kha-Ba-La framework. Self-consciousness as technology.",
+    "description": "13-wing interactive consciousness architecture. 17 public symbolic-computational engines. Kha-Ba-La framework. Self-consciousness as technology.",
     "keywords": [
       "consciousness architecture",
       "self-consciousness technology",
@@ -575,7 +575,7 @@
     ]
   },
   "handoff": {
-    "summary": "Tryambakam Noesis is a 13-wing interactive consciousness architecture website built with React 19, Three.js, and TypeScript. It presents 15+ symbolic-computational engines through an infinite 3D canvas interface, exploring themes of self-consciousness as technology via the Kha-Ba-La framework (Kha=Spirit, Ba=Body, La=Inertia). The site integrates Vedic astrology (Jyotisha, Nakshatra, Vimshottari Dasha), Western systems (Human Design, Gene Keys, Enneagram), and biofield science (HRV coherence, Tattva cycles, Rāga resonance). Products are physical manifestations of the engines (Attars, Crystals, Kopina, Orgonite, Pendants, Sacred Burnables). Two witness agents — Pichet (Structure, Sanskrit) and Aletheos (Flow, Greek) — embody the dialectic of discipline and emergence.",
+    "summary": "Tryambakam Noesis is a 13-wing interactive consciousness architecture website built with React 19, Three.js, and TypeScript. It presents 17 public symbolic-computational engines through an infinite 3D canvas interface, exploring themes of self-consciousness as technology via the Kha-Ba-La framework (Kha=Spirit, Ba=Body, La=Inertia). The site integrates Vedic astrology (Jyotisha, Nakshatra, Vimshottari Dasha), Western systems (Human Design, Gene Keys, Enneagram), and biofield science (HRV coherence, Tattva cycles, Rāga resonance). Products are physical manifestations of the engines (Attars, Crystals, Kopina, Orgonite, Pendants, Sacred Burnables). Two witness agents — Pichet (Structure, Sanskrit) and Aletheos (Flow, Greek) — embody the dialectic of discipline and emergence.",
     "key_takeaways": [
       "13 interconnected wings navigable via infinite 3D canvas or linear mode",
       "17 engines = 11 Rust core + 6 TypeScript bridges = 68 directional views",

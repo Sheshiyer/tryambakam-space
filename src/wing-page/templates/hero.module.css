@@ -162,7 +162,7 @@
 .heroHeadline {
   font-family: "Panchang", sans-serif;
   font-size: 82px;
-  font-weight: 800; /* ExtraBold */
+  font-weight: 600;
   line-height: 0.95;
   letter-spacing: -3px;
   margin: 0 0 30px 0;
