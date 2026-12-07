@@ -8,7 +8,7 @@ const PILLAR_DETAILS = [
   {
     label: "KHA — SPIRIT — OBSERVER",
     items: [
-      "Engine consultations — 15+ engines",
+      "Engine consultations — 17 public engines",
       "Witness prompts — observing the observer",
       "Consciousness level tracking — depth metrics",
       "Pattern recognition across temporal, spatial, energetic data",

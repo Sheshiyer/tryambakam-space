@@ -4,7 +4,7 @@ export function Frame({ hidden }: { hidden?: boolean }) {
   return (
     <header className={`frame ${styles.frame} ${hidden ? styles.hidden : ""}`}>
       <div className={styles.frame__top}>
-        <img src="/logo/SVG/Asset 5.svg" className={styles.frame__logoImage} alt="Tryambakam Noesis Logo" />
+        <img src="/logo/trinity-hex.jpg" className={styles.frame__logoImage} alt="Tryambakam Noesis" />
       </div>
 
       <div className={styles.frame__center}>

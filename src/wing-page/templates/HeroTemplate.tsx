@@ -174,7 +174,7 @@ export function HeroTemplate({ wing, imageUrl, onClose }: Props) {
               <span className={styles.tierName}>Free Tier</span>
               <span className={styles.tierPrice}>$0</span>
               <span className={styles.tierDesc}>
-                All digital access&nbsp;&mdash; 16&nbsp;engines, Somatic Canticles, .init&nbsp;Protocols,
+                All digital access&nbsp;&mdash; 17&nbsp;public engines, Somatic Canticles, .init&nbsp;Protocols,
                 The&nbsp;Plumber&nbsp;&mdash; permanently available at no cost.
               </span>
             </div>

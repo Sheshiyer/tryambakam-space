@@ -87,13 +87,15 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  mix-blend-mode: difference;
+  /* The trinity-hex render carries its own dark field. Difference blend
+     inverted that photograph, so the lockup is drawn in normal mode. */
+  mix-blend-mode: normal;
 }
 
 .frame__logoImage {
-  height: 40px;
+  height: 64px;
   width: auto;
-  opacity: 0.8;
+  opacity: 0.95;
   filter: drop-shadow(0 0 10px rgba(213, 172, 90, 0.4));
   transition: all 0.3s ease;
   animation: subtleGlow 4s ease-in-out infinite;
@@ -247,7 +249,7 @@
   }
 
   .frame__logoImage {
-    height: 50px;
+    height: 72px;
   }
 }
 
@@ -259,7 +261,7 @@
   }
 
   .frame__logoImage {
-    height: 32px;
+    height: 44px;
   }
 
   .frame__scattered {

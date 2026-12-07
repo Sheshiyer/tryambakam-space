@@ -48,7 +48,7 @@
 Entry point with sovereignty-first donation modal and sacred geometry backdrop.
 
 ### 🧠 Engine Matrix (01) 
-15+ engines in a 4×4 grid plus bridge cell with compass directions (STABILIZE/HEAL/CREATE/MUTATE).
+17 public engines in a 4×4 grid plus bridge cell with compass directions (STABILIZE/HEAL/CREATE/MUTATE).
 
 ### 🏛️ Three Pillars (02)
 Kha-Ba-La framework deep dives — Vedic Intelligence, Western Precision, Biofield & Sonic.
