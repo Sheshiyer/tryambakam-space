@@ -17,6 +17,7 @@
     "check": "npm run check:types && npm run check:biome && npm run check:qa && npm run check:engine-registry && npm run check:ctas",
     "lint": "npm run check:biome",
     "format": "biome check --write --unsafe",
+    "render:og-card": "node scripts/render-trinity-hex-card.mjs",
     "preview": "vite preview",
     "test:visual": "playwright test",
     "test:visual:update": "playwright test --update-snapshots"

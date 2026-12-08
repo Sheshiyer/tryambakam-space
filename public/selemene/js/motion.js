@@ -612,15 +612,10 @@ async function boot() {
 
   let sampler = null;
   try {
-    // TODO(brand 2026-12-07): the Field mark is trinity-hex
-    // (public/logo/trinity-hex.jpg, copied from Sheshiyer/noesis-daily
-    // public/img/trinity-hex.jpg). Visible <img> fallbacks already use it.
-    // This sampler needs an SVG path plus a real alpha mask
-    // (getPointAtLength and opaque pixels). The JPEG has no alpha, so
-    // sampling it would fill a square. Do not trace a new outline.
-    // Until an alpha or SVG trinity-hex file is supplied, the particle
-    // field still samples the archived compass-and-lotus sigil.
-    sampler = await buildSvgSampler('/selemene/assets/tryambakam-sigil.svg', {
+    // Trinity-hex geometry (public/logo/trinity-hex.svg), traced from the
+    // approved JPEG. The old compass-and-lotus file stays at
+    // /selemene/assets/tryambakam-sigil.svg and is no longer sampled.
+    sampler = await buildSvgSampler('/logo/trinity-hex.svg', {
       radius: 5.3,
       resolution: 512,
     });
