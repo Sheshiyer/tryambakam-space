@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" width="720" height="720" role="img" aria-labelledby="title desc">
+  <title id="title">Trinity hex</title>
+  <desc id="desc">Geometric trace of public/logo/trinity-hex.jpg: pointy-top hexagon, three rings, center, and hexagonal base. Fitted to that render for the particle sampler. The JPEG remains the approved mark.</desc>
+  <!-- Coordinates are in the 720px frame of public/logo/trinity-hex.jpg. -->
+  <g fill="#c5a017">
+    <path d="M 360 78 L 578 205 L 578 445 L 360 545 L 142 445 L 142 205 Z" />
+    <path d="M 572.0 575.0 L 465.0 633.9 L 251.0 633.9 L 144.0 575.0 L 251.0 516.1 L 465.0 516.1 Z" />
+    <path fill-rule="evenodd" d="M 236.0 204.0 A 124.0 124.0 0 1 0 484.0 204.0 A 124.0 124.0 0 1 0 236.0 204.0 Z M 260.0 204.0 A 100.0 100.0 0 1 0 460.0 204.0 A 100.0 100.0 0 1 0 260.0 204.0 Z M 324.3 357.0 A 124.0 124.0 0 1 0 572.3 357.0 A 124.0 124.0 0 1 0 324.3 357.0 Z M 348.3 357.0 A 100.0 100.0 0 1 0 548.3 357.0 A 100.0 100.0 0 1 0 348.3 357.0 Z M 147.7 357.0 A 124.0 124.0 0 1 0 395.7 357.0 A 124.0 124.0 0 1 0 147.7 357.0 Z M 171.7 357.0 A 100.0 100.0 0 1 0 371.7 357.0 A 100.0 100.0 0 1 0 171.7 357.0 Z" />
+    <path fill="#10b5a7" d="M 332.0 306.0 A 28.0 28.0 0 1 0 388.0 306.0 A 28.0 28.0 0 1 0 332.0 306.0 Z" />
+  </g>
+</svg>

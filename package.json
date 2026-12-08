@@ -17,6 +17,7 @@
     "check": "npm run check:types && npm run check:biome && npm run check:qa && npm run check:engine-registry && npm run check:ctas",
     "lint": "npm run check:biome",
     "format": "biome check --write --unsafe",
+    "render:og-card": "node scripts/render-trinity-hex-card.mjs",
     "preview": "vite preview",
     "test:visual": "playwright test",
     "test:visual:update": "playwright test --update-snapshots"
@@ -39,6 +40,7 @@
     "@vitejs/plugin-react": "^5.1.2",
     "babel-plugin-react-compiler": "^1.0.0",
     "esbuild": "0.25.12",
+    "opentype.js": "1.3.4",
     "sharp": "0.34.5",
     "typescript": "~5.9.3",
     "vite": "^7.2.7"
