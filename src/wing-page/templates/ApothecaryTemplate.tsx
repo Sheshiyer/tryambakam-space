@@ -55,6 +55,9 @@ export function ApothecaryTemplate({ wing, imageUrl, onClose }: Props) {
         {/* Thesis — W10-T08: Lore text */}
         <section className={styles.thesisSection}>
           <p className={styles.thesisText}>{wing.description}</p>
+          <a className={styles.atlasLink} href="https://rashivana.tryambakam.space/">
+            Explore Rāśi Vana <span aria-hidden="true">↗</span>
+          </a>
         </section>
 
         {/* Spec Labels — W10-T06: Minimalist ingredient label style */}
