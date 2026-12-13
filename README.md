@@ -48,7 +48,7 @@
 Entry point with sovereignty-first donation modal and sacred geometry backdrop.
 
 ### 🧠 Engine Matrix (01) 
-18 public engines in a 4×4 grid plus a featured row (Rāga bridge and Financial Biosensor) with compass directions (STABILIZE/HEAL/CREATE/MUTATE).
+18 public engines in a 4×4 grid plus a featured row (Rāga bridge and Financial Biosensor). Compass directions (STABILIZE/HEAL/CREATE/MUTATE) cover the 17 engines that have one: 4 × 17 = 68.
 
 ### 🏛️ Three Pillars (02)
 Kha-Ba-La framework deep dives — Vedic Intelligence, Western Precision, Biofield & Sonic.

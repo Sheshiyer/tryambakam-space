@@ -25,7 +25,8 @@ export function EngineMatrixTemplate({ wing, imageUrl, onClose }: Props) {
   const matrixEngines = ENGINES.filter((engine) => engine.id <= 16);
   const featuredEngines = ENGINES.filter((engine) => engine.id > 16);
   const publicCount = ENGINES.length;
-  const compassViews = publicCount * 4;
+  const directedEngines = ENGINES.filter((engine) => engine.compassDirection);
+  const compassViews = directedEngines.length * 4;
 
   // Row and Col calc for intersection lines
   const hoverRow = hoveredCell ? Math.floor((hoveredCell - 1) / 4) : null;
@@ -40,7 +41,7 @@ export function EngineMatrixTemplate({ wing, imageUrl, onClose }: Props) {
       </div>
 
       <header className={styles.topNav}>
-        <div className={styles.sysText}>[ CORE ] NOESIS_ENGINE v1.0</div>
+        <div className={styles.sysText}>[ CORE ] NOESIS_ENGINE</div>
         <button type="button" onClick={onClose} className={styles.escapeBtn}>
           ESCAPE
         </button>
@@ -131,7 +132,7 @@ export function EngineMatrixTemplate({ wing, imageUrl, onClose }: Props) {
           <div className={styles.cliReadout}>
             <div className={styles.cliLine}>&gt; initializing {publicCount} public engines...</div>
             <div className={styles.cliLine}>
-              &gt; mapping {compassViews} directional views — {publicCount} public engines × 4 compass directions
+              &gt; mapping {compassViews} directional views — 4 × {directedEngines.length} = {compassViews}
             </div>
             <div className={styles.cliLine}>&gt; {wing.description}</div>
           </div>

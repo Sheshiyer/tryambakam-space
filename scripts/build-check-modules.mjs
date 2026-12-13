@@ -32,4 +32,12 @@ await Promise.all([
     platform: "node",
     logLevel: "silent",
   }),
+  build({
+    entryPoints: [join(ROOT, "src/data/products.ts")],
+    outfile: join(outdir, "products.mjs"),
+    bundle: true,
+    format: "esm",
+    platform: "node",
+    logLevel: "silent",
+  }),
 ]);

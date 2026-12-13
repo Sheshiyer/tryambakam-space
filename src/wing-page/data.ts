@@ -61,7 +61,7 @@ export const WINGS: WingData[] = [
     specs: [
       { label: "Framework", value: "Kha-Ba-La" },
       { label: "Engines", value: "18 Public" },
-      { label: "Compass Views", value: "4 × 18 = 72" },
+      { label: "Compass Views", value: "4 × 17 = 68" },
     ],
     features: [
       {
@@ -210,27 +210,26 @@ export const WINGS: WingData[] = [
     title: "18 Public\nEngines",
     subtitle: "The Computational Core",
     description:
-      "18 public engines. 12 Rust engines. 6 TypeScript lenses. Sub-millisecond calculations. \
-      Panchanga timing × five-fold calendar. Vedic Clock × time-of-day activation. \
+      "18 public engines. 12 Rust engines. 6 TypeScript lenses. \
+      Panchanga × five limbs (tithi, nakshatra, yoga, karana, vara). Vedic Clock × time-of-day activation. \
       Human Design × bodygraph mechanics. Gene Keys × Shadow/Gift/Siddhi arc. \
-      Enneagram × nine-point movement. Raaga × 72 Melakarta melodic maps. \
-      Biofield × HRV/EDA/GSR signals. Biorhythm × physical/emotional/intellectual cycles. \
-      Face Reading × physiognomic mapping. Numerology × birth-data number patterns. \
+      Enneagram × nine-point movement. Raaga × lookup and render of a chosen melakarta, 72 Melakarta maps. \
+      Biofield × simulated preview without PIP hardware. Biorhythm × physical/emotional/intellectual cycles. \
+      Face Reading × preview of mock analysis. Numerology × birth-data number patterns. \
       Planetary Transits × current sky weather. Vimshottari Dasha × 120-year cycles. \
       I-Ching × 64-state navigation. Sacred Geometry × mathematical symmetries. \
-      NadaBrahman × acoustic synthesis. Sigil Forge × symbolic geometry. Tarot × card draws and spread interpretations for reflection. \
+      NadaBrahman × Melakarta raga recommendation, no audio. Sigil Forge × a glyph you draw. Tarot × card draws and spread interpretations for reflection. \
       Financial Biosensor × decision-reflection surface over five registered engines and one optional biometric sample. \
       Compass Direction × STABILIZE/HEAL/CREATE/MUTATE. \
-      4 × 18 = 72 directional views. One unrepeatable consciousness.",
+      4 × 17 = 68 directional views. One unrepeatable consciousness.",
     specs: [
       { label: "Rust Engines", value: "12" },
       { label: "TypeScript Lenses", value: "6 — Cross-platform" },
-      { label: "Compass Directions", value: "4 × 18 = 72" },
-      { label: "Calculation Speed", value: "<1ms per synthesis" },
+      { label: "Compass Directions", value: "4 × 17 = 68" },
     ],
     features: [
       {
-        title: "The Compass — 4 Directions Across 18 Public Engines",
+        title: "The Compass — 4 Directions Across 17 Engines",
         desc: "STABILIZE for when coherence is the priority. HEAL for when integration is required. \
           CREATE for when expression wants channels. MUTATE for when the pattern demands reconfiguration. \
           The system does not prescribe — it orients. You choose the direction.",
@@ -449,7 +448,7 @@ export const WINGS: WingData[] = [
        bioalchemy you can touch, ritual you can inhabit.",
     specs: [
       { label: "Category", value: "Wellness" },
-      { label: "Range", value: "12 Products" },
+      { label: "Range", value: "6 Products" },
       { label: "Tier", value: "Luxury" },
     ],
     features: [

@@ -881,12 +881,12 @@ function CompassOverlay() {
       {/* biome-ignore lint/a11y/useKeyWithClickEvents: simple overlay */}
       {/* biome-ignore lint/a11y/noStaticElementInteractions: simple overlay */}
       <div className={`${styles.compassNode} ${styles.compassSouth}`} onClick={() => thrust(0, -20)}>
-        <span className={styles.compassLabel}>HEAL</span>
+        <span className={styles.compassLabel}>CREATE</span>
       </div>
       {/* biome-ignore lint/a11y/useKeyWithClickEvents: simple overlay */}
       {/* biome-ignore lint/a11y/noStaticElementInteractions: simple overlay */}
       <div className={`${styles.compassNode} ${styles.compassEast}`} onClick={() => thrust(20, 0)}>
-        <span className={styles.compassLabel}>CREATE</span>
+        <span className={styles.compassLabel}>HEAL</span>
       </div>
       {/* biome-ignore lint/a11y/useKeyWithClickEvents: simple overlay */}
       {/* biome-ignore lint/a11y/noStaticElementInteractions: simple overlay */}

@@ -34,7 +34,7 @@ export const PRODUCTS: Product[] = [
     category: "Essential Oil Attars",
     engineConnection: "Resonance Architecture",
     description:
-      "Engine-matched frequency attars — each oil blend tuned to the acoustic frequency synthesis of a specific engine consultation.",
+      "Attars paired with Resonance Architecture consultations. That engine recommends a Melakarta raga and does not synthesize audio.",
     materials: "Pure essential oils, traditional attar distillation",
     availability: "Not available to reserve",
     imageUrl: "/artworks/products/product-attars.png",
