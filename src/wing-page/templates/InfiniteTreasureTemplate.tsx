@@ -22,7 +22,7 @@ const QUADRANT_DETAILS: {
     direction: "N — STABILIZE",
     subtitle: "Duty & Foundation",
     bullets: [
-      "Temporal Grammar — five-fold calendar for auspicious timing",
+      "Temporal Grammar — five limbs: tithi, nakshatra, yoga, karana, vara",
       "Birth chart architecture — life structure mapping",
       "Numeric Architecture — archetypal patterns in birth data",
     ],
@@ -33,17 +33,17 @@ const QUADRANT_DETAILS: {
     bullets: [
       "Chronofield — 120-year planetary period mapping",
       "Biorhythm healing — Three-Wave Cycle calibration",
-      "Circadian Cartography — organ activation timing",
+      "Resonance Architecture — Melakarta raga recommendation, no audio",
+      "Nine-Point Architecture — fixation-to-essence movement",
     ],
   },
   {
     direction: "S — CREATE",
     subtitle: "Desire & Manifestation",
     bullets: [
-      "Sigil Forge — symbolic geometry creation",
-      "Resonance Architecture — sound as computational substrate",
+      "Circadian Cartography — organ activation timing",
       "Geometric Resonance — mathematical symmetry tools",
-      "Raga Resonance — 72 Melakarta melodic maps",
+      "Active Planetary Weather — transit analysis",
     ],
   },
   {
@@ -51,8 +51,8 @@ const QUADRANT_DETAILS: {
     subtitle: "Liberation & Transformation",
     bullets: [
       "Gift-Shadow Spectrum — developmental arc mapping",
-      "Active Planetary Weather — transit analysis",
-      "Nine-Point Architecture — fixation-to-essence movement",
+      "Sigil Forge — a glyph you draw",
+      "Raga Resonance — looks up a chosen melakarta (72 Melakarta maps)",
     ],
   },
 ];

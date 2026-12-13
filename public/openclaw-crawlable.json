@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "schema": "openclaw-crawlable",
-  "generated_at": "2026-03-13T18:35:16Z",
+  "generated_at": "2026-12-13",
   "context": {
     "brand": "Tryambakam Noesis",
     "tagline": "Self-Consciousness as Technology",
@@ -179,7 +179,7 @@
         "type": "grid",
         "headline": "18 Public Engines",
         "subheadline": "The Computational Core",
-        "key_message": "4 × 18 = 72 directional views. One unrepeatable consciousness.",
+        "key_message": "4 × 17 = 68 directional views. One unrepeatable consciousness.",
         "elements": ["4x4_grid", "compass_directions", "engine_cards", "kosha_mapping"]
       },
       {
@@ -294,7 +294,7 @@
       },
       {
         "name": "18 Public Symbolic-Computational Engines",
-        "description": "12 Rust engines + 6 TypeScript lenses (cross-platform) = 72 directional views",
+        "description": "12 Rust engines + 6 TypeScript lenses (cross-platform) = 18 public engines. Compass views: 4 × 17 = 68.",
         "categories": ["Rust Core", "TS Bridge"],
         "compass": ["STABILIZE", "HEAL", "CREATE", "MUTATE"]
       },
@@ -335,7 +335,7 @@
       },
       {
         "name": "Rāga Resonance",
-        "description": "72 Melakarta system — acoustic frequency synthesis correlating to HRV bands",
+        "description": "72 Melakarta system — looks up and renders a chosen melakarta, correlating to HRV bands",
         "origin": "Carnatic music theory",
         "notes": ["Shadja", "Rishabha", "Gandhara", "Madhyama", "Panchama", "Dhaivata", "Nishada"]
       },
@@ -391,7 +391,7 @@
         "id": "essential-oil-attars",
         "name": "Essential Oil Attars",
         "category": "Attars",
-        "description": "Engine-matched frequency attars — each oil blend tuned to the acoustic frequency synthesis",
+        "description": "Attars paired with Resonance Architecture consultations. That engine recommends a Melakarta raga and does not synthesize audio.",
         "engine_connection": "Resonance Architecture",
         "materials": "Pure essential oils, traditional attar distillation",
         "price_range": "Not available to reserve"
@@ -453,23 +453,24 @@
       }
     ],
     "engines": [
-      { "id": 1, "name": "Temporal Grammar", "computes": "Five-fold calendar for auspicious timing (Panchanga)", "direction": "STABILIZE", "kosha": "Annamaya", "category": "Rust Core" },
+      { "id": 1, "name": "Temporal Grammar", "computes": "Five limbs of the Vedic calendar: tithi, nakshatra, yoga, karana, and vara", "direction": "STABILIZE", "kosha": "Annamaya", "category": "Rust Core" },
       { "id": 2, "name": "Chronofield", "computes": "120-year planetary period mapping", "direction": "HEAL", "kosha": "Pranamaya", "category": "Rust Core" },
       { "id": 3, "name": "Energetic Authority", "computes": "Bodygraph mechanics — how your wiring makes choices", "direction": "CREATE", "kosha": "Manomaya", "category": "Rust Core" },
       { "id": 4, "name": "Gift-Shadow Spectrum", "computes": "Shadow → Gift → Activated State arc", "direction": "MUTATE", "kosha": "Vijnanamaya", "category": "Rust Core" },
       { "id": 5, "name": "Numeric Architecture", "computes": "Archetypal number patterns in birth data", "direction": "STABILIZE", "kosha": "Annamaya", "category": "Rust Core" },
       { "id": 6, "name": "Three-Wave Cycle", "computes": "Physical / Emotional / Intellectual biorhythm mapping", "direction": "HEAL", "kosha": "Pranamaya", "category": "Rust Core" },
       { "id": 7, "name": "Circadian Cartography", "computes": "Organ activation mapped to time-of-day", "direction": "CREATE", "kosha": "Annamaya", "category": "Rust Core" },
-      { "id": 8, "name": "Bioelectric Field", "computes": "Measurable electromagnetic patterns in subtle body", "direction": "MUTATE", "kosha": "Pranamaya", "category": "Rust Core" },
-      { "id": 9, "name": "Physiognomic Mapping", "computes": "Facial feature correlation to organ health", "direction": "STABILIZE", "kosha": "Annamaya", "category": "Rust Core" },
-      { "id": 10, "name": "Resonance Architecture", "computes": "Acoustic frequency synthesis", "direction": "HEAL", "kosha": "Anandamaya", "category": "Rust Core" },
+      { "id": 8, "name": "Bioelectric Field", "computes": "Preview of simulated biofield readings. This crate does not read PIP hardware.", "direction": "MUTATE", "kosha": "Pranamaya", "category": "Rust Core" },
+      { "id": 9, "name": "Physiognomic Mapping", "computes": "Preview. Stub analysis that returns mock data.", "direction": "STABILIZE", "kosha": "Annamaya", "category": "Rust Core" },
+      { "id": 10, "name": "Resonance Architecture", "computes": "Recommends a Melakarta raga from time of day, dosha, mood, and chakra. No audio input or output.", "direction": "HEAL", "kosha": "Anandamaya", "category": "Rust Core" },
       { "id": 11, "name": "Active Planetary Weather", "computes": "Current planetary positions relative to natal chart", "direction": "CREATE", "kosha": "Vijnanamaya", "category": "Rust Core" },
-      { "id": 12, "name": "Sigil Forge", "computes": "Symbolic geometry creation engine", "direction": "MUTATE", "kosha": "Vijnanamaya", "category": "TS Bridge" },
+      { "id": 12, "name": "Sigil Forge", "computes": "Guides a glyph you draw. It does not generate vector geometry.", "direction": "MUTATE", "kosha": "Vijnanamaya", "category": "TS Bridge" },
       { "id": 13, "name": "Hexagram Navigation", "computes": "64-state pattern recognition oracle", "direction": "STABILIZE", "kosha": "Manomaya", "category": "TS Bridge" },
       { "id": 14, "name": "Nine-Point Architecture", "computes": "9-type fixation-to-essence movement", "direction": "HEAL", "kosha": "Manomaya", "category": "TS Bridge" },
       { "id": 15, "name": "Geometric Resonance", "computes": "Mathematical symmetries underlying reality", "direction": "CREATE", "kosha": "Anandamaya", "category": "TS Bridge" },
       { "id": 16, "name": "Tarot", "computes": "Card draws and spread interpretations for reflection", "direction": "MUTATE", "kosha": "Anandamaya", "category": "TS Bridge" },
-      { "id": 17, "name": "Raga Resonance", "computes": "Generative rāga composition — 72 Melakarta melodic maps for state-specific practice", "direction": "MUTATE", "kosha": "Anandamaya", "category": "TS Bridge" }
+      { "id": 17, "name": "Raga Resonance", "computes": "Looks up a chosen melakarta and returns its profile for rendering — 72 Melakarta maps", "direction": "MUTATE", "kosha": "Anandamaya", "category": "TS Bridge" },
+      { "id": 18, "name": "Financial Biosensor", "computes": "Decision-reflection surface. Composes five registered engines and one optional biometric sample into a reading. It reports what its sources register; it does not decide, and it does not forecast.", "direction": null, "kosha": null, "category": "Rust Core", "kind": "composed-surface" }
     ]
   },
   "technical": {
@@ -578,7 +579,7 @@
     "summary": "Tryambakam Noesis is a 13-wing interactive consciousness architecture website built with React 19, Three.js, and TypeScript. It presents 18 public symbolic-computational engines through an infinite 3D canvas interface, exploring themes of self-consciousness as technology via the Kha-Ba-La framework (Kha=Spirit, Ba=Body, La=Inertia). The site integrates Vedic astrology (Jyotisha, Nakshatra, Vimshottari Dasha), Western systems (Human Design, Gene Keys, Enneagram), and biofield science (HRV coherence, Tattva cycles, Rāga resonance). Products are physical manifestations of the engines (Attars, Crystals, Kopina, Orgonite, Pendants, Sacred Burnables). Two witness agents — Pichet (Structure, Sanskrit) and Aletheos (Flow, Greek) — embody the dialectic of discipline and emergence.",
     "key_takeaways": [
       "13 interconnected wings navigable via infinite 3D canvas or linear mode",
-      "18 engines = 12 Rust core + 6 TypeScript lenses = 72 directional views",
+      "18 engines = 12 Rust core + 6 TypeScript lenses. Compass views: 4 × 17 = 68.",
       "Kha-Ba-La is the foundational triad: Spirit (Kha), Body (Ba), Inertia (La)",
       "Purusha Witness is the core practice: observation without identification",
       "HRV coherence at 0.1 Hz is the physiological signature of witness state",

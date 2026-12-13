@@ -13,7 +13,7 @@ export const CTA_MODAL_CONTENT = {
   },
   "biosensor-dashboard": {
     title: "Biosensor Dashboard",
-    body: "A local preview of the clarity-over-anxiety dashboard: HRV readiness, timing windows, and act-or-wait guidance.",
+    body: "A local preview of the clarity-over-anxiety dashboard: HRV readiness, timing windows, and a reflection that does not decide.",
   },
   "agents-detail": {
     title: "Witness Agents",

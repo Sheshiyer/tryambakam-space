@@ -1,5 +1,5 @@
 import { createHash } from "node:crypto";
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 
@@ -31,7 +31,9 @@ const PUBLIC_ENGINE_NAMES = [
 ];
 
 const registry = JSON.parse(readFileSync(FIXTURE_PATH, "utf8"));
-const { ENGINES } = await import(pathToFileURL(join(ROOT, "node_modules/.tmp/tryambakam-check", "engines.mjs")));
+const checkModules = join(ROOT, "node_modules/.tmp/tryambakam-check");
+const { ENGINES } = await import(pathToFileURL(join(checkModules, "engines.mjs")));
+const { PRODUCTS } = await import(pathToFileURL(join(checkModules, "products.mjs")));
 
 const failures = [];
 const expected = new Set(registry.public_engine_ids);
@@ -79,16 +81,32 @@ if (rustCount !== rustExpected || tsCount !== tsExpected || ENGINES.length !== t
 }
 
 const wingCopy = readFileSync(join(ROOT, "src/wing-page/data.ts"), "utf8");
+const directedCount = ENGINES.filter((engine) => engine.compassDirection).length;
+const compassClaim = `4 × ${directedCount} = ${directedCount * 4}`;
+if (financial?.compassDirection) {
+  failures.push("financial-biosensor has no compass direction, so it is outside the 4 × N product.");
+}
+if (directedCount !== total - 1) {
+  failures.push(
+    `Compass product must count catalog entries that have a direction. Found ${directedCount}; expected ${total - 1}.`,
+  );
+}
+
 const requiredClaims = [
   `${total} public engines`,
   `${rustExpected} Rust engines`,
   `${tsExpected} TypeScript lenses`,
   `${total} Public`,
-  `4 × ${total} = ${4 * total}`,
+  compassClaim,
 ];
 
 for (const claim of requiredClaims) {
   if (!wingCopy.includes(claim)) failures.push(`Wing copy is missing registry-backed claim: ${claim}`);
+}
+
+const productCount = PRODUCTS.length;
+if (!wingCopy.includes(`${productCount} Products`)) {
+  failures.push(`Wing copy product range must match products.ts (${productCount}).`);
 }
 
 for (const name of PUBLIC_ENGINE_NAMES) {
@@ -109,6 +127,91 @@ const staleClaims = [
 
 for (const staleClaim of staleClaims) {
   if (wingCopy.includes(staleClaim)) failures.push(`Wing copy still contains non-registry engine claim "${staleClaim}".`);
+}
+
+// Phrases Selemene contradicts. Scanned on live copy only, so a historical
+// audit note can still quote the old wording.
+const stalePhrases = [
+  "sub-millisecond",
+  "<1ms",
+  "4 × 18 = 72",
+  "acoustic synthesis",
+  "acoustic frequency synthesis",
+  "organ health",
+  "pip install noesis-tui",
+  "12 Products",
+  "12 products",
+];
+const staleTokens = [/\bEDA\b/, /\bGSR\b/];
+
+function collectLiveCopyFiles() {
+  const files = [];
+  const walk = (dir) => {
+    for (const entry of readdirSync(dir, { withFileTypes: true })) {
+      const full = join(dir, entry.name);
+      if (entry.isDirectory()) walk(full);
+      else if (/\.(ts|tsx|txt|json|md)$/.test(entry.name)) files.push(full);
+    }
+  };
+  walk(join(ROOT, "src"));
+  files.push(join(ROOT, "public/llms.txt"), join(ROOT, "public/openclaw-crawlable.json"), join(ROOT, "README.md"));
+  return files;
+}
+
+for (const file of collectLiveCopyFiles()) {
+  const text = readFileSync(file, "utf8");
+  const lowered = text.toLowerCase();
+  for (const phrase of stalePhrases) {
+    if (lowered.includes(phrase.toLowerCase())) {
+      failures.push(`Live copy ${file.slice(ROOT.length + 1)} still contains contradicted phrase "${phrase}".`);
+    }
+  }
+  for (const token of staleTokens) {
+    if (token.test(text)) {
+      failures.push(`Live copy ${file.slice(ROOT.length + 1)} still contains contradicted token ${token}.`);
+    }
+  }
+}
+
+const llms = readFileSync(join(ROOT, "public/llms.txt"), "utf8");
+if (!llms.includes(compassClaim)) failures.push(`llms.txt is missing compass claim ${compassClaim}.`);
+if (!llms.includes(`${productCount} products`)) {
+  failures.push(`llms.txt product count must match products.ts (${productCount}).`);
+}
+
+const openclaw = JSON.parse(readFileSync(join(ROOT, "public/openclaw-crawlable.json"), "utf8"));
+const openclawEngines = openclaw?.entities?.engines ?? [];
+if (!openclawEngines.some((engine) => engine.id === 18)) {
+  failures.push("openclaw-crawlable.json must include E-18.");
+}
+if (openclawEngines.length !== total) {
+  failures.push(`openclaw-crawlable.json must list ${total} engines. Found ${openclawEngines.length}.`);
+}
+const openclawProducts = openclaw?.entities?.products ?? [];
+if (openclawProducts.length !== productCount) {
+  failures.push(`openclaw-crawlable.json lists ${openclawProducts.length} products; products.ts has ${productCount}.`);
+}
+if (!JSON.stringify(openclaw).includes(compassClaim)) {
+  failures.push(`openclaw-crawlable.json is missing compass claim ${compassClaim}.`);
+}
+
+const matrixSource = readFileSync(join(ROOT, "src/wing-page/templates/EngineMatrixTemplate.tsx"), "utf8");
+if (!matrixSource.includes("engine.compassDirection")) {
+  failures.push("Engine matrix compass count must be derived from entries that have a direction.");
+}
+if (matrixSource.includes("publicCount * 4") || matrixSource.includes("ENGINES.length * 4")) {
+  failures.push("Engine matrix must not multiply the full catalog length by 4.");
+}
+if (matrixSource.includes("v1.0")) {
+  failures.push("Engine matrix must not advertise a v1.0 the Selemene catalog does not use.");
+}
+
+const workspaceSource = readFileSync(join(ROOT, "src/wing-page/templates/WorkspaceTemplate.tsx"), "utf8");
+if (!workspaceSource.includes("cargo install noesis-tui")) {
+  failures.push("Workspace install command must be the Selemene-documented cargo install noesis-tui.");
+}
+if (!workspaceSource.includes("16 engine consultations")) {
+  failures.push("Workspace consultation count must match the 16 engines noesis-tui lists.");
 }
 
 // Optional sibling readback. Never required for a standalone build.

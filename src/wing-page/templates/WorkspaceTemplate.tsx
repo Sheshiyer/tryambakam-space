@@ -165,18 +165,8 @@ export function WorkspaceTemplate({ wing, imageUrl, onClose }: Props) {
           <div className={styles.installBlock}>
             <div className={styles.installLabel}>INSTALL VIA CARGO</div>
             <div className={styles.codeBlock}>
-              <code>cargo install noesis</code>
-              <button type="button" className={styles.copyBtn} onClick={() => handleCopy("cargo install noesis")}>
-                {copied ? "COPIED" : "COPY"}
-              </button>
-            </div>
-          </div>
-
-          <div className={styles.installBlock}>
-            <div className={styles.installLabel}>OR VIA PIP</div>
-            <div className={styles.codeBlock}>
-              <code>pip install noesis-tui</code>
-              <button type="button" className={styles.copyBtn} onClick={() => handleCopy("pip install noesis-tui")}>
+              <code>cargo install noesis-tui</code>
+              <button type="button" className={styles.copyBtn} onClick={() => handleCopy("cargo install noesis-tui")}>
                 {copied ? "COPIED" : "COPY"}
               </button>
             </div>
@@ -185,7 +175,7 @@ export function WorkspaceTemplate({ wing, imageUrl, onClose }: Props) {
           <div className={styles.tuiFeatures}>
             <h3>What You Get</h3>
             <ul>
-              <li>18 public engine consultations from the command line</li>
+              <li>16 engine consultations from the command line</li>
               <li>.init protocol runner with breath timing</li>
               <li>Compass orientation and biorhythm sync</li>
               <li>Full Kha-Ba-La framework navigation</li>
