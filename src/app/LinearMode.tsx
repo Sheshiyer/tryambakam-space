@@ -4,6 +4,7 @@ import { CTAModalHost } from "~/src/components/CTAModalHost";
 import { createCTACallbacks, dispatchCTA, getCTAHref } from "~/src/utils/cta-actions";
 import { WingPage } from "~/src/wing-page";
 import { WINGS } from "~/src/wing-page/data";
+import { TerminalEgg } from "./TerminalEgg";
 import styles from "./linear-mode.module.css";
 
 export function LinearMode({ forcedFallback = false }: { forcedFallback?: boolean }) {
@@ -31,6 +32,7 @@ export function LinearMode({ forcedFallback = false }: { forcedFallback?: boolea
     return (
       <>
         <CTAModalHost />
+        <TerminalEgg />
         <WingPage wing={wing} imageUrl={wingImage ?? ""} open onClose={handleClose} />
       </>
     );
@@ -39,6 +41,7 @@ export function LinearMode({ forcedFallback = false }: { forcedFallback?: boolea
   return (
     <>
       <CTAModalHost />
+      <TerminalEgg />
       <div className={styles.container}>
       <header className={styles.header}>
         <div className={styles.headerInner}>

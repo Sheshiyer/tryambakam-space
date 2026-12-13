@@ -375,7 +375,7 @@
         "description": "Smoking blends and incense crafted to support specific engine consultations",
         "engine_connection": "Engine-specific blends — different engines, different scents",
         "materials": "Organic herbs, resins, sacred woods",
-        "price_range": "$30–$80",
+        "price_range": "Not available to reserve",
         "compass_mapping": "Each blend corresponds to a compass direction and kosha layer"
       },
       {
@@ -385,7 +385,7 @@
         "description": "Bioelectric sacral interface — a physical instrument for measuring and modulating the body's electromagnetic field",
         "engine_connection": "Bioelectric Field engine integration",
         "materials": "Bronze, ceramic, bioelectric sensors",
-        "price_range": "$120–$245"
+        "price_range": "Not available to reserve"
       },
       {
         "id": "essential-oil-attars",
@@ -394,7 +394,7 @@
         "description": "Engine-matched frequency attars — each oil blend tuned to the acoustic frequency synthesis",
         "engine_connection": "Resonance Architecture",
         "materials": "Pure essential oils, traditional attar distillation",
-        "price_range": "$45–$95"
+        "price_range": "Not available to reserve"
       },
       {
         "id": "orgonite-pyramids",
@@ -403,7 +403,7 @@
         "description": "Biofield harmonizers cast with the Tryambakam sigil",
         "engine_connection": "Bioelectric Field",
         "materials": "Orgonite resin, metal shavings, crystals, bronze sigil",
-        "price_range": "$80–$165"
+        "price_range": "Not available to reserve"
       },
       {
         "id": "crystal-arrays",
@@ -412,7 +412,7 @@
         "description": "Geometric resonance tools arranged in sacred geometry patterns",
         "engine_connection": "Geometric Resonance engine",
         "materials": "Natural crystals, dark wood base, brass fittings",
-        "price_range": "$60–$145"
+        "price_range": "Not available to reserve"
       },
       {
         "id": "resonance-pendants",
@@ -421,7 +421,7 @@
         "description": "Wearable frequency anchors — pendants cast with engine-specific sigil variations",
         "engine_connection": "Resonance Architecture",
         "materials": "Bronze, leather cord, engraved sigil",
-        "price_range": "$55–$120"
+        "price_range": "Not available to reserve"
       }
     ],
     "agents": [
@@ -468,7 +468,7 @@
       { "id": 13, "name": "Hexagram Navigation", "computes": "64-state pattern recognition oracle", "direction": "STABILIZE", "kosha": "Manomaya", "category": "TS Bridge" },
       { "id": 14, "name": "Nine-Point Architecture", "computes": "9-type fixation-to-essence movement", "direction": "HEAL", "kosha": "Manomaya", "category": "TS Bridge" },
       { "id": 15, "name": "Geometric Resonance", "computes": "Mathematical symmetries underlying reality", "direction": "CREATE", "kosha": "Anandamaya", "category": "TS Bridge" },
-      { "id": 16, "name": "Sigil Forge Bridge", "computes": "Duplicate Selemene registry bridge entry for symbolic geometry creation", "direction": "MUTATE", "kosha": "Anandamaya", "category": "TS Bridge" },
+      { "id": 16, "name": "Tarot", "computes": "Card draws and spread interpretations for reflection", "direction": "MUTATE", "kosha": "Anandamaya", "category": "TS Bridge" },
       { "id": 17, "name": "Raga Resonance", "computes": "Generative rāga composition — 72 Melakarta melodic maps for state-specific practice", "direction": "MUTATE", "kosha": "Anandamaya", "category": "TS Bridge" }
     ]
   },

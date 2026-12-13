@@ -4,7 +4,7 @@ export interface Product {
   engineConnection: string;
   description: string;
   materials: string;
-  priceRange: string;
+  availability: string;
   imageUrl: string;
 }
 
@@ -16,7 +16,7 @@ export const PRODUCTS: Product[] = [
     description:
       "Smoking blends and incense crafted to support specific engine consultations. Each blend corresponds to a compass direction and kosha layer.",
     materials: "Organic herbs, resins, sacred woods",
-    priceRange: "$30–$80",
+    availability: "Not available to reserve",
     imageUrl: "/artworks/products/product-sacred-burnables.png",
   },
   {
@@ -26,7 +26,7 @@ export const PRODUCTS: Product[] = [
     description:
       "Bioelectric sacral interface — a physical instrument for measuring and modulating the body's electromagnetic field during practice.",
     materials: "Bronze, ceramic, bioelectric sensors",
-    priceRange: "$120–$245",
+    availability: "Not available to reserve",
     imageUrl: "/artworks/products/product-kopina.png",
   },
   {
@@ -36,7 +36,7 @@ export const PRODUCTS: Product[] = [
     description:
       "Engine-matched frequency attars — each oil blend tuned to the acoustic frequency synthesis of a specific engine consultation.",
     materials: "Pure essential oils, traditional attar distillation",
-    priceRange: "$45–$95",
+    availability: "Not available to reserve",
     imageUrl: "/artworks/products/product-attars.png",
   },
   {
@@ -46,7 +46,7 @@ export const PRODUCTS: Product[] = [
     description:
       "Biofield harmonizers cast with the Tryambakam sigil. Designed to create a coherent electromagnetic environment for practice.",
     materials: "Orgonite resin, metal shavings, crystals, bronze sigil",
-    priceRange: "$80–$165",
+    availability: "Not available to reserve",
     imageUrl: "/artworks/products/product-orgonite.png",
   },
   {
@@ -56,7 +56,7 @@ export const PRODUCTS: Product[] = [
     description:
       "Geometric resonance tools arranged in sacred geometry patterns. Each array maps to the mathematical symmetries computed by the Geometric Resonance engine.",
     materials: "Natural crystals, dark wood base, brass fittings",
-    priceRange: "$60–$145",
+    availability: "Not available to reserve",
     imageUrl: "/artworks/products/product-crystals.png",
   },
   {
@@ -66,7 +66,7 @@ export const PRODUCTS: Product[] = [
     description:
       "Wearable frequency anchors — pendants cast with engine-specific sigil variations. Designed to maintain coherence between sessions.",
     materials: "Bronze, leather cord, engraved sigil",
-    priceRange: "$55–$120",
+    availability: "Not available to reserve",
     imageUrl: "/artworks/products/product-pendants.png",
   },
 ];
