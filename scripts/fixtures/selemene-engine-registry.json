@@ -1,0 +1,32 @@
+{
+  "recorded_at": "2026-11-11",
+  "source_repository": "Selemene-engine",
+  "source_commit": "1ea9fd7fa3f32fec014d8bb585671c20d8b5f9f6",
+  "source_path": "crates/noesis-orchestrator/src/lib.rs",
+  "source_sha256": "66a8e44a0e692e0e93c0119e2cae4544e8b2f9f7c97e573665f084710edf2b5e",
+  "source_constant": "SUPPORTED_ENGINE_IDS",
+  "public_lens_ids": [
+    "biofield",
+    "biorhythm",
+    "enneagram",
+    "face-reading",
+    "gene-keys",
+    "human-design",
+    "i-ching",
+    "nadabrahman",
+    "numerology",
+    "panchanga",
+    "raaga",
+    "sacred-geometry",
+    "sigil-forge",
+    "tarot",
+    "transits",
+    "vedic-clock",
+    "vimshottari"
+  ],
+  "supporting_capability_ids": [
+    "biofield-capture",
+    "financial-biosensor"
+  ],
+  "scope": "Source-supported IDs; not deployed health, user access or engine output acceptance."
+}

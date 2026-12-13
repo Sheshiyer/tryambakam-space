@@ -167,10 +167,10 @@ export const ENGINES: Engine[] = [
   },
   {
     id: 16,
-    selemeneEngineId: "sigil-forge",
-    name: "Sigil Forge Bridge",
+    selemeneEngineId: "tarot",
+    name: "Tarot",
     category: "TS Bridge",
-    whatItComputes: "Duplicate Selemene registry bridge entry for symbolic geometry creation",
+    whatItComputes: "Card draws and spread interpretations for reflection",
     compassDirection: "W",
     compassLabel: "MUTATE",
     koshaLayer: "Anandamaya",

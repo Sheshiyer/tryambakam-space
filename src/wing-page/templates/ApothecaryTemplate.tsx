@@ -96,7 +96,7 @@ export function ApothecaryTemplate({ wing, imageUrl, onClose }: Props) {
                 <p className={styles.productDesc}>{product.description}</p>
                 <div className={styles.productMeta}>
                   <span>{product.materials}</span>
-                  <span className={styles.productPrice}>{product.priceRange}</span>
+                  <span className={styles.productPrice}>{product.availability}</span>
                 </div>
               </button>
             ))}
@@ -126,10 +126,10 @@ export function ApothecaryTemplate({ wing, imageUrl, onClose }: Props) {
             <p>{selectedProduct.description}</p>
             <h3>Materials</h3>
             <p>{selectedProduct.materials}</p>
-            <h3>Investment</h3>
-            <p className={styles.priceDisplay}>{selectedProduct.priceRange}</p>
+            <h3>Availability</h3>
+            <p className={styles.priceDisplay}>{selectedProduct.availability}</p>
             <button type="button" className={styles.reserveBtn} onClick={() => setSelectedProduct(null)}>
-              COMING SOON — RESERVE
+              CLOSE DETAILS
             </button>
           </div>
         )}

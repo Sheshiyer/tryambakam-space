@@ -218,7 +218,7 @@ export const WINGS: WingData[] = [
       Face Reading × physiognomic mapping. Numerology × birth-data number patterns. \
       Planetary Transits × current sky weather. Vimshottari Dasha × 120-year cycles. \
       I-Ching × 64-state navigation. Sacred Geometry × mathematical symmetries. \
-      NadaBrahman × acoustic synthesis. Sigil Forge × symbolic geometry, represented twice in the current registry. \
+      NadaBrahman × acoustic synthesis. Sigil Forge × symbolic geometry. Tarot × card draws and spread interpretations for reflection. \
       Compass Direction × STABILIZE/HEAL/CREATE/MUTATE. \
       4 × 17 = 68 directional views. One unrepeatable consciousness.",
     // ENHANCED: Added sub-millisecond spec
