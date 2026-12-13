@@ -71,7 +71,7 @@ export function TerminalEgg() {
     const terminalLogs = [
       "Opening the local terminal preview...",
       "No account or API credential is created.",
-      "Catalog: 17 public engines × 4 compass directions.",
+      "Catalog: 18 public engines × 4 compass directions.",
       "This preview does not grant API or account access.",
       "== PREVIEW READY ==",
       "",

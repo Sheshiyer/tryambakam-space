@@ -33,9 +33,9 @@
         "index": 1,
         "slug": "sixteen-engines",
         "number": "01",
-        "title": "17 Public Engines",
+        "title": "18 Public Engines",
         "subtitle": "The Computational Core",
-        "theme": "17 public engines in a 4×4 grid plus bridge cell with compass directions (STABILIZE/HEAL/CREATE/MUTATE)",
+        "theme": "18 public engines in a 4×4 grid plus a featured row (Rāga bridge and Financial Biosensor) with compass directions (STABILIZE/HEAL/CREATE/MUTATE)",
         "compass_direction": "ALL",
         "kha_ba_la": "Kha (Spirit)",
         "cta": "View Engine Map"
@@ -56,8 +56,8 @@
         "slug": "financial-biosensor",
         "number": "03",
         "title": "Financial Biosensor",
-        "subtitle": "Clarity Over Anxiety",
-        "theme": "Bloomberg-terminal-inspired data visualization with Tattva cycle decision windows",
+        "subtitle": "Decision-Reflection Surface",
+        "theme": "House-model decision-reflection surface. It composes five registered engines and one optional biometric sample. It does not decide, and it does not forecast.",
         "compass_direction": "E",
         "kha_ba_la": "Ba (Body)",
         "cta": "Access Dashboard"
@@ -171,15 +171,15 @@
         "type": "landing",
         "headline": "Tryambakam Noesis",
         "subheadline": "Self-Generating Code Well",
-        "key_message": "You have optimized everything except the optimizer. 17 public engines. One unrepeatable consciousness.",
+        "key_message": "You have optimized everything except the optimizer. 18 public engines. One unrepeatable consciousness.",
         "elements": ["sacred_geometry_backdrop", "donation_modal", "wing_navigation"]
       },
       {
         "id": "engine_matrix",
         "type": "grid",
-        "headline": "17 Public Engines",
+        "headline": "18 Public Engines",
         "subheadline": "The Computational Core",
-        "key_message": "4 × 17 = 68 directional views. One unrepeatable consciousness.",
+        "key_message": "4 × 18 = 72 directional views. One unrepeatable consciousness.",
         "elements": ["4x4_grid", "compass_directions", "engine_cards", "kosha_mapping"]
       },
       {
@@ -210,9 +210,9 @@
         "id": "financial_biosensor",
         "type": "dashboard",
         "headline": "Financial Biosensor",
-        "subheadline": "Clarity Over Anxiety",
-        "key_message": "Tattva cycles — 5 elements × 24 phases = 120-minute decision windows.",
-        "elements": ["tattva_cycle_viz", "hrv_signals", "weekly_foresight", "act_wait_indicator"]
+        "subheadline": "Decision-Reflection Surface",
+        "key_message": "Financial Biosensor composes five registered engines and one optional biometric sample. The Daily Decision Index is a declared house model. It does not decide, and it does not forecast.",
+        "elements": ["daily_decision_index", "house_model", "composed_surface", "provenance"]
       },
       {
         "id": "regenerative_field",
@@ -284,7 +284,7 @@
         "name": "Kha-Ba-La Framework",
         "description": "Triadic consciousness architecture: Kha (Spirit/Witness), Ba (Body/Field), La (Inertia/Resistance)",
         "origin": "Sanskrit-Egyptian synthesis",
-        "application": "Structural foundation for all 17 public engines"
+        "application": "Structural foundation for all 18 public engines"
       },
       {
         "name": "Purusha Witness",
@@ -293,8 +293,8 @@
         "key_insight": "The witness is not the thought. The witness is not the emotion."
       },
       {
-        "name": "17 Public Symbolic-Computational Engines",
-        "description": "11 Rust engines (sub-millisecond) + 6 TypeScript lenses (cross-platform) = 68 directional views",
+        "name": "18 Public Symbolic-Computational Engines",
+        "description": "12 Rust engines + 6 TypeScript lenses (cross-platform) = 72 directional views",
         "categories": ["Rust Core", "TS Bridge"],
         "compass": ["STABILIZE", "HEAL", "CREATE", "MUTATE"]
       },
@@ -515,7 +515,7 @@
   },
   "seo": {
     "title": "Tryambakam Noesis — Self-Consciousness as Technology",
-    "description": "13-wing interactive consciousness architecture. 17 public symbolic-computational engines. Kha-Ba-La framework. Self-consciousness as technology.",
+    "description": "13-wing interactive consciousness architecture. 18 public symbolic-computational engines. Kha-Ba-La framework. Self-consciousness as technology.",
     "keywords": [
       "consciousness architecture",
       "self-consciousness technology",
@@ -575,10 +575,10 @@
     ]
   },
   "handoff": {
-    "summary": "Tryambakam Noesis is a 13-wing interactive consciousness architecture website built with React 19, Three.js, and TypeScript. It presents 17 public symbolic-computational engines through an infinite 3D canvas interface, exploring themes of self-consciousness as technology via the Kha-Ba-La framework (Kha=Spirit, Ba=Body, La=Inertia). The site integrates Vedic astrology (Jyotisha, Nakshatra, Vimshottari Dasha), Western systems (Human Design, Gene Keys, Enneagram), and biofield science (HRV coherence, Tattva cycles, Rāga resonance). Products are physical manifestations of the engines (Attars, Crystals, Kopina, Orgonite, Pendants, Sacred Burnables). Two witness agents — Pichet (Structure, Sanskrit) and Aletheos (Flow, Greek) — embody the dialectic of discipline and emergence.",
+    "summary": "Tryambakam Noesis is a 13-wing interactive consciousness architecture website built with React 19, Three.js, and TypeScript. It presents 18 public symbolic-computational engines through an infinite 3D canvas interface, exploring themes of self-consciousness as technology via the Kha-Ba-La framework (Kha=Spirit, Ba=Body, La=Inertia). The site integrates Vedic astrology (Jyotisha, Nakshatra, Vimshottari Dasha), Western systems (Human Design, Gene Keys, Enneagram), and biofield science (HRV coherence, Tattva cycles, Rāga resonance). Products are physical manifestations of the engines (Attars, Crystals, Kopina, Orgonite, Pendants, Sacred Burnables). Two witness agents — Pichet (Structure, Sanskrit) and Aletheos (Flow, Greek) — embody the dialectic of discipline and emergence.",
     "key_takeaways": [
       "13 interconnected wings navigable via infinite 3D canvas or linear mode",
-      "17 engines = 11 Rust core + 6 TypeScript bridges = 68 directional views",
+      "18 engines = 12 Rust core + 6 TypeScript lenses = 72 directional views",
       "Kha-Ba-La is the foundational triad: Spirit (Kha), Body (Ba), Inertia (La)",
       "Purusha Witness is the core practice: observation without identification",
       "HRV coherence at 0.1 Hz is the physiological signature of witness state",

@@ -1,15 +1,25 @@
 {
-  "recorded_at": "2026-11-11",
-  "source_repository": "Selemene-engine",
-  "source_commit": "1ea9fd7fa3f32fec014d8bb585671c20d8b5f9f6",
-  "source_path": "crates/noesis-orchestrator/src/lib.rs",
-  "source_sha256": "66a8e44a0e692e0e93c0119e2cae4544e8b2f9f7c97e573665f084710edf2b5e",
-  "source_constant": "SUPPORTED_ENGINE_IDS",
-  "public_lens_ids": [
+  "recorded_at": "2026-12-13",
+  "source_repository": "https://github.com/Sheshiyer/Selemene-engine",
+  "source_commit": "c50595b212c8ca6856fa06452abd43393da60f25",
+  "source_path": "docs/baseline/engine-matrix.json",
+  "source_sha256": "c5b404a55f4705bf7b9d2a742a2b97786ffbc230a671383f7751afd7da7f1aa4",
+  "orchestrator_path": "crates/noesis-orchestrator/src/lib.rs",
+  "orchestrator_constant": "SUPPORTED_ENGINE_IDS",
+  "orchestrator_sha256": "66a8e44a0e692e0e93c0119e2cae4544e8b2f9f7c97e573665f084710edf2b5e",
+  "counts": {
+    "rust_engines": 12,
+    "ts_engines": 6,
+    "total_engines": 18,
+    "lens_engines_public": 16,
+    "composed_surfaces": 1
+  },
+  "public_engine_ids": [
     "biofield",
     "biorhythm",
     "enneagram",
     "face-reading",
+    "financial-biosensor",
     "gene-keys",
     "human-design",
     "i-ching",
@@ -24,9 +34,6 @@
     "vedic-clock",
     "vimshottari"
   ],
-  "supporting_capability_ids": [
-    "biofield-capture",
-    "financial-biosensor"
-  ],
-  "scope": "Source-supported IDs; not deployed health, user access or engine output acceptance."
+  "supporting_capability_ids": ["biofield-capture"],
+  "scope": "Public catalog follows docs/baseline/engine-matrix.json counts.total_engines (18). financial-biosensor is a rust composed-surface inside that total. biofield-capture stays in SUPPORTED_ENGINE_IDS and out of the matrix. lens_engines_public remains 16 in the matrix and is not the public catalog total."
 }

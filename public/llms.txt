@@ -19,15 +19,15 @@ Triadic model mapping consciousness dimensions:
 ### Purusha Witness
 The observer pattern derived from Samkhya philosophy—the unchanging consciousness that witnesses all experience without identification. The foundational stance for all practices.
 
-### 16 Engines
+### 18 Engines
 Symbolic-computational engines powering self-integration:
-- 11 Rust engines (performance-critical, systems-level)
-- 5 TypeScript engines (interface, coordination, web-native)
+- 12 Rust engines (includes Financial Biosensor, a composed surface)
+- 6 TypeScript lenses (cross-platform)
 
 Each engine represents a specific capability: coherence detection, pattern recognition, somatic mapping, decision support, and more.
 
 ### Tattva Cycles
-Elemental timing system based on 5 tattvas (elements) × 24 phases = 120-minute decision windows. Used for financial biosensing and optimal timing protocols.
+Elemental timing system based on 5 tattvas (elements) × 24 phases = 120-minute decision windows. This is prior site copy. The Financial Biosensor engine does not describe tattva cycles. It is a house-model decision-reflection surface: it composes five registered engines and one optional biometric sample, and it does not decide or forecast.
 
 ### HRV Coherence
 Cardiac coherence protocol at 0.1 Hz (6 breaths/minute) for autonomic regulation. Heart rate variability as a biosignal for self-integration state.
@@ -45,9 +45,9 @@ Systems-theory concept: the system creates conditions for its own transcendence.
 | 01 | Witness Yourself | "The Observer Pattern" | Purusha Witness, self-observation |
 | 02 | Self Integration | "Regenerative Intelligence Field" | HRV coherence, 0.1 Hz protocol |
 | 03 | Three Pillars | "The Elemental Trinity" | Vedic × Western × Sonic synthesis |
-| 04 | 15+ Engines | "The Computational Core" | 11 Rust + 5 TypeScript engines |
+| 04 | 18 Engines | "The Computational Core" | 12 Rust + 6 TypeScript engines |
 | 05 | Somatic Canticles | "A Story That Reads You Back" | 27-chapter interactive trilogy |
-| 06 | Financial Biosensor | "Clarity Over Anxiety" | Tattva cycles, 120-min windows |
+| 06 | Financial Biosensor | "Decision-Reflection Surface" | House-model reading. Does not decide or forecast |
 | 07 | Witness Agents | "Structure & Flow" | Pichet & Aletheos AI agents |
 | 08 | Initiation Protocols | "Micro-rituals" | .init protocol, 90-second threshold |
 | 09 | Infinite Treasure | "The Hunt Never Ends" | Dharma/Artha/Kama/Moksha pursuits |
@@ -92,7 +92,7 @@ public/             # Static assets
 - **Precision**: Technical accuracy matters—use correct terminology
 - **Invitation over instruction**: Guide, don't command
 - **Minimal ornamentation**: Let the architecture speak
-- **Symbol-first**: Numbers carry meaning (13 wings, 15+ engines, 5 tattvas, etc.)
+- **Symbol-first**: Numbers carry meaning (13 wings, 18 engines, 5 tattvas, etc.)
 
 ### Terminology Conventions
 - "Wing" not "Section" or "Page"

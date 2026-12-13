@@ -12,10 +12,6 @@ type Props = {
 
 const COHERENCE_WAVE = [42, 58, 67, 73, 65, 52, 48, 55, 71, 82, 78, 63, 51, 47, 53, 68, 76, 84, 79, 61, 49, 44, 56, 69];
 
-const TATTVA_CYCLE = ["AKASHA · ETHER", "VAYU · AIR", "TEJAS · FIRE", "APAS · WATER", "PRITHVI · EARTH"] as const;
-
-const SPEC_VALUES = ["0.8742", "0.6218", "0.9156"];
-
 const GANTT_TRACKS = [
   { width: "65%", left: "5%" },
   { width: "45%", left: "15%" },
@@ -26,15 +22,13 @@ export function FinancialBiosensorTemplate({ wing, imageUrl, onClose }: Props) {
   const handleCTA = React.useCallback(() => {
     dispatchCTA(wing.ctaAction, createCTACallbacks(onClose));
   }, [wing.ctaAction, onClose]);
-  const [tick, setTick] = React.useState(0);
   const [coherence, setCoherence] = React.useState<number[]>(COHERENCE_WAVE);
   const tickRef = React.useRef(0);
 
   React.useEffect(() => {
-    // Deterministic live tick mimicking financial streams
+    // Layout motion only. These samples are not an engine reading.
     const interval = setInterval(() => {
       tickRef.current += 1;
-      setTick((prev) => (prev + 1) % 100);
       setCoherence((prev) => {
         const next = [...prev.slice(1), COHERENCE_WAVE[tickRef.current % COHERENCE_WAVE.length]];
         return next;
@@ -51,10 +45,10 @@ export function FinancialBiosensorTemplate({ wing, imageUrl, onClose }: Props) {
 
       <header className={styles.topBar}>
         <div className={styles.tickerTape}>
-          <span>SYS.COH {coherence[coherence.length - 1]}%</span>
-          <span className={styles.tickGlow}>▲</span>
-          <span style={{ marginLeft: 20 }}>TATTVA.CYCLE [{TATTVA_CYCLE[tick % 5]}]</span>
-          <span style={{ marginLeft: 20 }}>DAILY DECISION INDEX</span>
+          <span>DAILY DECISION INDEX</span>
+          <span className={styles.tickGlow}>·</span>
+          <span style={{ marginLeft: 20 }}>HOUSE-MODEL</span>
+          <span style={{ marginLeft: 20 }}>NOT A FORECAST</span>
         </div>
         <button type="button" className={styles.closeBtn} onClick={onClose}>
           TERMINATE [X]
@@ -89,12 +83,11 @@ export function FinancialBiosensorTemplate({ wing, imageUrl, onClose }: Props) {
           {/* Coherence Forecast Sparkline */}
           <div className={styles.dataModule}>
             <div className={styles.moduleHeader}>
-              <span>7-DAY ROLLING COHERENCE FORECAST</span>
-              <span>LIVE</span>
+              <span>HOUSE MODEL</span>
             </div>
             <div className={styles.sparklineContainer}>
               <svg viewBox="0 0 100 100" preserveAspectRatio="none" className={styles.sparklineSvg}>
-                <title>7-day rolling coherence forecast sparkline</title>
+                <title>House-model layout. Not an engine reading.</title>
                 <path d={sparklinePath} fill="none" stroke="var(--color-coherence-emerald)" strokeWidth="1" />
                 {/* Fill gradient below sparkline */}
                 <path d={`${sparklinePath} L 100,100 L 0,100 Z`} fill="url(#emeraldGrad)" opacity="0.1" />
@@ -120,7 +113,6 @@ export function FinancialBiosensorTemplate({ wing, imageUrl, onClose }: Props) {
                 <tr>
                   <th scope="col">Parameter</th>
                   <th scope="col">Value</th>
-                  <th scope="col">Coefficient</th>
                 </tr>
               </thead>{" "}
               <tbody>
@@ -128,7 +120,6 @@ export function FinancialBiosensorTemplate({ wing, imageUrl, onClose }: Props) {
                   <tr key={spec.label} className={i % 2 === 0 ? styles.rowEven : styles.rowOdd}>
                     <td>{spec.label}</td>
                     <td className={styles.dataHighlight}>{spec.value}</td>
-                    <td>{SPEC_VALUES[i % 3]}</td>
                   </tr>
                 ))}
               </tbody>
@@ -137,7 +128,7 @@ export function FinancialBiosensorTemplate({ wing, imageUrl, onClose }: Props) {
 
           {/* W06-T06: Temporal Decision Windows (Gantt style) */}
           <div className={styles.dataModule}>
-            <div className={styles.moduleHeader}>TEMPORAL DECISION WINDOWS</div>
+            <div className={styles.moduleHeader}>WHAT IT REPORTS</div>
             <div className={styles.ganttContainer}>
               {wing.features.map((f, i) => (
                 <div key={f.title} className={styles.ganttRow}>

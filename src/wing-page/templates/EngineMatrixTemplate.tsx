@@ -11,13 +11,21 @@ type Props = {
   onClose: () => void;
 };
 
+function cellDirection(engine: Engine): string {
+  if (engine.kind === "composed-surface") return "COMPOSED";
+  return engine.compassLabel ?? "";
+}
+
 export function EngineMatrixTemplate({ wing, imageUrl, onClose }: Props) {
   const [hoveredCell, setHoveredCell] = React.useState<number | null>(null);
   const [selectedEngine, setSelectedEngine] = React.useState<Engine | null>(null);
 
-  // Split engines: 16 in the 4×4 matrix, 17th (raaga) as a featured bridge panel.
-  const matrixEngines = ENGINES.slice(0, 16);
-  const bridgeEngine = ENGINES.find((e) => e.selemeneEngineId === "raaga");
+  // 4×4 stays the first 16 catalog entries (Tarot remains E-16).
+  // E-17 Raaga and E-18 Financial Biosensor share a featured row under the grid.
+  const matrixEngines = ENGINES.filter((engine) => engine.id <= 16);
+  const featuredEngines = ENGINES.filter((engine) => engine.id > 16);
+  const publicCount = ENGINES.length;
+  const compassViews = publicCount * 4;
 
   // Row and Col calc for intersection lines
   const hoverRow = hoveredCell ? Math.floor((hoveredCell - 1) / 4) : null;
@@ -69,7 +77,7 @@ export function EngineMatrixTemplate({ wing, imageUrl, onClose }: Props) {
                     role="button"
                   >
                     <span className={styles.categoryBadge}>{engine.category === "Rust Core" ? "RS" : "TS"}</span>
-                    <div className={styles.dirLabel}>{engine.compassLabel}</div>
+                    <div className={styles.dirLabel}>{cellDirection(engine)}</div>
                     <div className={styles.engineId}>E-{engine.id.toString().padStart(2, "0")}</div>
                     <div className={styles.engineName}>{engine.name}</div>
 
@@ -80,31 +88,36 @@ export function EngineMatrixTemplate({ wing, imageUrl, onClose }: Props) {
                 );
               })}
             </div>
-            {bridgeEngine && (
-              // biome-ignore lint/a11y/useSemanticElements: Wide bridge cell with complex flex layout
-              <div
-                className={`${styles.bridgeCell} ${hoveredCell === bridgeEngine.id ? styles.activeCell : ""}`}
-                onMouseEnter={() => setHoveredCell(bridgeEngine.id)}
-                onMouseLeave={() => setHoveredCell(null)}
-                onClick={() => setSelectedEngine(bridgeEngine)}
-                onKeyDown={(e) => {
-                  if (e.key === "Enter" || e.key === " ") {
-                    e.preventDefault();
-                    setSelectedEngine(bridgeEngine);
-                  }
-                }}
-                tabIndex={0}
-                role="button"
-              >
-                <div className={styles.bridgeMeta}>
-                  <span className={styles.categoryBadge}>{bridgeEngine.category === "Rust Core" ? "RS" : "TS"}</span>
-                  <div className={styles.dirLabel}>{bridgeEngine.compassLabel}</div>
-                </div>
-                <div className={styles.bridgeMain}>
-                  <div className={styles.engineId}>E-{bridgeEngine.id.toString().padStart(2, "0")}</div>
-                  <div className={styles.engineName}>{bridgeEngine.name}</div>
-                </div>
-                <div className={styles.bridgeDesc}>{bridgeEngine.whatItComputes}</div>
+            {featuredEngines.length > 0 && (
+              <div className={styles.featuredRow}>
+                {featuredEngines.map((engine) => (
+                  // biome-ignore lint/a11y/useSemanticElements: Wide featured cell with complex flex layout
+                  <div
+                    key={engine.id}
+                    className={`${styles.bridgeCell} ${hoveredCell === engine.id ? styles.activeCell : ""}`}
+                    onMouseEnter={() => setHoveredCell(engine.id)}
+                    onMouseLeave={() => setHoveredCell(null)}
+                    onClick={() => setSelectedEngine(engine)}
+                    onKeyDown={(e) => {
+                      if (e.key === "Enter" || e.key === " ") {
+                        e.preventDefault();
+                        setSelectedEngine(engine);
+                      }
+                    }}
+                    tabIndex={0}
+                    role="button"
+                  >
+                    <div className={styles.bridgeMeta}>
+                      <span className={styles.categoryBadge}>{engine.category === "Rust Core" ? "RS" : "TS"}</span>
+                      <div className={styles.dirLabel}>{cellDirection(engine)}</div>
+                    </div>
+                    <div className={styles.bridgeMain}>
+                      <div className={styles.engineId}>E-{engine.id.toString().padStart(2, "0")}</div>
+                      <div className={styles.engineName}>{engine.name}</div>
+                    </div>
+                    <div className={styles.bridgeDesc}>{engine.whatItComputes}</div>
+                  </div>
+                ))}
               </div>
             )}
           </div>
@@ -116,8 +129,10 @@ export function EngineMatrixTemplate({ wing, imageUrl, onClose }: Props) {
           <h2 className={styles.pageSubtitle}>:: {wing.subtitle}</h2>
 
           <div className={styles.cliReadout}>
-            <div className={styles.cliLine}>&gt; initializing 17 public engines...</div>
-            <div className={styles.cliLine}>&gt; mapping 68 directional views — 17 public engines × 4 compass directions</div>
+            <div className={styles.cliLine}>&gt; initializing {publicCount} public engines...</div>
+            <div className={styles.cliLine}>
+              &gt; mapping {compassViews} directional views — {publicCount} public engines × 4 compass directions
+            </div>
             <div className={styles.cliLine}>&gt; {wing.description}</div>
           </div>
 
@@ -150,16 +165,27 @@ export function EngineMatrixTemplate({ wing, imageUrl, onClose }: Props) {
           <div className={styles.engineModal}>
             <div className={styles.engineBadge}>
               <span className={styles.engineCat}>{selectedEngine.category}</span>
-              <span className={styles.engineDir}>
-                {selectedEngine.compassDirection} — {selectedEngine.compassLabel}
-              </span>
+              {selectedEngine.kind === "composed-surface" ? (
+                <span className={styles.engineDir}>Composed surface</span>
+              ) : (
+                selectedEngine.compassDirection &&
+                selectedEngine.compassLabel && (
+                  <span className={styles.engineDir}>
+                    {selectedEngine.compassDirection} — {selectedEngine.compassLabel}
+                  </span>
+                )
+              )}
             </div>
             <h3>What It Computes</h3>
             <p>{selectedEngine.whatItComputes}</p>
-            <h3>Kosha Layer</h3>
-            <p>{selectedEngine.koshaLayer}</p>
+            {selectedEngine.koshaLayer ? (
+              <>
+                <h3>Kosha Layer</h3>
+                <p>{selectedEngine.koshaLayer}</p>
+              </>
+            ) : null}
             <a href="/#sixteen-engines" className={styles.selemeneLink}>
-              View all 17 public engines →
+              View all {publicCount} public engines →
             </a>
           </div>
         )}
