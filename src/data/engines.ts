@@ -9,9 +9,11 @@ export interface Engine {
   name: string;
   category: EngineCategory;
   whatItComputes: string;
-  compassDirection: CompassDirection;
-  compassLabel: CompassLabel;
-  koshaLayer: KoshaLayer;
+  compassDirection?: CompassDirection;
+  compassLabel?: CompassLabel;
+  koshaLayer?: KoshaLayer;
+  /** Present when Selemene records a kind other than a tradition lens. */
+  kind?: "composed-surface";
 }
 
 export const ENGINES: Engine[] = [
@@ -184,6 +186,15 @@ export const ENGINES: Engine[] = [
     compassDirection: "W",
     compassLabel: "MUTATE",
     koshaLayer: "Anandamaya",
+  },
+  {
+    id: 18,
+    selemeneEngineId: "financial-biosensor",
+    name: "Financial Biosensor",
+    category: "Rust Core",
+    kind: "composed-surface",
+    whatItComputes:
+      "Decision-reflection surface. Composes five registered engines and one optional biometric sample into a reading. It reports what its sources register; it does not decide, and it does not forecast.",
   },
 ];
 

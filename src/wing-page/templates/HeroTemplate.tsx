@@ -169,8 +169,8 @@ export function HeroTemplate({ wing, imageUrl, onClose }: Props) {
           <div className={styles.tierGrid}>
             <div className={styles.tierCard}>
               <span className={styles.tierName}>Digital tools</span>
-              <span className={styles.tierPrice}>17 public engines</span>
-              <span className={styles.tierDesc}>The catalog lists 17 public engines. Access depends on the service.</span>
+              <span className={styles.tierPrice}>18 public engines</span>
+              <span className={styles.tierDesc}>The catalog lists 18 public engines. Access depends on the service.</span>
             </div>
 
             <div className={styles.tierCard}>

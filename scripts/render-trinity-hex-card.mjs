@@ -23,7 +23,7 @@ const HEIGHT = 630;
 const VOID = "#070B1D";
 const TYPE = "#F0EDE3";
 const GOLD = "#C5A017";
-const LINE = "17 public engines of self-integration.";
+const LINE = "18 public engines of self-integration.";
 const WORD_A = "TRYAMBAKAM";
 const WORD_B = "NOESIS";
 

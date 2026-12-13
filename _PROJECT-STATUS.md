@@ -38,6 +38,6 @@ Manual log. The auto-generated snapshot above was not regenerated.
 - Terminal: the `tn_free_` value is a preview id that grants no access. `TerminalEgg` is also mounted in linear mode.
 - Prices: replaced with "Not available to reserve" in products, the hero modal, and `public/openclaw-crawlable.json`.
 - Registry: `scripts/verify-engine-registry.mjs` uses the pinned fixture `scripts/fixtures/selemene-engine-registry.json` (Selemene `1ea9fd7`) by default. The wing-copy claim checks are kept.
-- **#10** is in progress (verify wing claims against the Selemene registry). Open item: live Selemene-engine `docs/baseline/engine-matrix.json` counts 18 total and 12 Rust engines because it includes `financial-biosensor`, while the approved site copy is "17 public engines" and "4 × 17 = 68". The check reads the pinned fixture, and that mismatch needs an owner decision. Any "CI check" criterion means a local check (`npm run check`); this repo does not use GitHub Actions. The issue stays open.
+- **#10** is in progress (verify wing claims against the Selemene registry). On 13 Dec 2026 Mage decided the public catalog follows `docs/baseline/engine-matrix.json` `total_engines` 18 and `rust_engines` 12, adding `financial-biosensor`. Site copy now says "18 public engines", "12 Rust engines", "6 TypeScript lenses", and "4 × 18 = 72". The check reads the pinned fixture at Selemene `c50595b`. Any "CI check" criterion means a local check (`npm run check`); this repo does not use GitHub Actions. The issue stays open.
 - **#11** is unchanged.
-- **#15** is unchanged.
+- **#15** stays open. `public/llms.txt` now says 12 Rust and 6 TypeScript, matching `ts_engines`. The issue's separate request to bind a `15+ Active` floor is not the current copy.

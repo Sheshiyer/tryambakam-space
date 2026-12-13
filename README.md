@@ -48,13 +48,13 @@
 Entry point with sovereignty-first donation modal and sacred geometry backdrop.
 
 ### 🧠 Engine Matrix (01) 
-17 public engines in a 4×4 grid plus bridge cell with compass directions (STABILIZE/HEAL/CREATE/MUTATE).
+18 public engines in a 4×4 grid plus a featured row (Rāga bridge and Financial Biosensor) with compass directions (STABILIZE/HEAL/CREATE/MUTATE).
 
 ### 🏛️ Three Pillars (02)
 Kha-Ba-La framework deep dives — Vedic Intelligence, Western Precision, Biofield & Sonic.
 
 ### 📊 Financial Biosensor (03)
-Bloomberg-terminal-inspired data visualization with Tattva cycle decision windows.
+Decision-reflection surface. A house-model reading over five registered engines and one optional biometric sample. It does not decide, and it does not forecast.
 
 ### 🌀 Regenerative Field (04)
 Kha-Ba-La coherence triad expansion with biofield mapping.
@@ -159,7 +159,7 @@ graph TD
 │   ├── 📂 app/                    # Shell: command palette, linear mode, terminal egg
 │   ├── 📂 components/             # Shared: Modal, LoadingSkeleton
 │   ├── 📂 data/                   # Canonical data
-│   │   ├── 📄 engines.ts          # 17 symbolic-computational engines
+│   │   ├── 📄 engines.ts          # 18 symbolic-computational engines
 │   │   ├── 📄 products.ts         # 6 apothecary products
 │   │   ├── 📄 canticles.ts        # 27-chapter trilogy
 │   │   └── 📄 protocols.ts        # 16 initiation protocols

@@ -54,14 +54,14 @@ export const WINGS: WingData[] = [
     subtitle: "Self-Generating Code Well",
     // ENHANCED: Added The Quine principle, "optimized everything except the optimizer" hook
     description:
-      "You have optimized everything except the optimizer. 17 public engines. One unrepeatable consciousness. \
+      "You have optimized everything except the optimizer. 18 public engines. One unrepeatable consciousness. \
       Tryambakam Noesis trains you to author your own meaning — through symbolic-computational engines \
       governed by Kha-Ba-La, grounded in the body, designed for your independence. \
       The system succeeds when you no longer need it.",
     specs: [
       { label: "Framework", value: "Kha-Ba-La" },
-      { label: "Engines", value: "17 Public" },
-      { label: "Compass Views", value: "4 × 17 = 68" },
+      { label: "Engines", value: "18 Public" },
+      { label: "Compass Views", value: "4 × 18 = 72" },
     ],
     features: [
       {
@@ -201,16 +201,16 @@ export const WINGS: WingData[] = [
   },
 
   // ==========================================================================
-  // WING 04 — SEVENTEEN ENGINES: "The Computational Core"
+  // WING 04 — EIGHTEEN ENGINES: "The Computational Core"
+  // The slug stays sixteen-engines so existing #sixteen-engines links keep working.
   // ==========================================================================
   {
     slug: "sixteen-engines",
     number: "04",
-    title: "17 Public\nEngines",
+    title: "18 Public\nEngines",
     subtitle: "The Computational Core",
-    // ENHANCED: Listed ALL 17 engines by name with technical specs
     description:
-      "17 public engines. 11 Rust engines. 6 TypeScript lenses. Sub-millisecond calculations. \
+      "18 public engines. 12 Rust engines. 6 TypeScript lenses. Sub-millisecond calculations. \
       Panchanga timing × five-fold calendar. Vedic Clock × time-of-day activation. \
       Human Design × bodygraph mechanics. Gene Keys × Shadow/Gift/Siddhi arc. \
       Enneagram × nine-point movement. Raaga × 72 Melakarta melodic maps. \
@@ -219,19 +219,18 @@ export const WINGS: WingData[] = [
       Planetary Transits × current sky weather. Vimshottari Dasha × 120-year cycles. \
       I-Ching × 64-state navigation. Sacred Geometry × mathematical symmetries. \
       NadaBrahman × acoustic synthesis. Sigil Forge × symbolic geometry. Tarot × card draws and spread interpretations for reflection. \
+      Financial Biosensor × decision-reflection surface over five registered engines and one optional biometric sample. \
       Compass Direction × STABILIZE/HEAL/CREATE/MUTATE. \
-      4 × 17 = 68 directional views. One unrepeatable consciousness.",
-    // ENHANCED: Added sub-millisecond spec
+      4 × 18 = 72 directional views. One unrepeatable consciousness.",
     specs: [
-      { label: "Rust Engines", value: "11 — Sub-millisecond" },
+      { label: "Rust Engines", value: "12" },
       { label: "TypeScript Lenses", value: "6 — Cross-platform" },
-      { label: "Compass Directions", value: "4 × 17 = 68" },
+      { label: "Compass Directions", value: "4 × 18 = 72" },
       { label: "Calculation Speed", value: "<1ms per synthesis" },
     ],
     features: [
-      // ENHANCED: Deepened compass direction explanation
       {
-        title: "The Compass — 4 Directions Across 17 Public Engines",
+        title: "The Compass — 4 Directions Across 18 Public Engines",
         desc: "STABILIZE for when coherence is the priority. HEAL for when integration is required. \
           CREATE for when expression wants channels. MUTATE for when the pattern demands reconfiguration. \
           The system does not prescribe — it orients. You choose the direction.",
@@ -243,7 +242,7 @@ export const WINGS: WingData[] = [
     ],
     cta: "View Engine Map",
     ctaAction: { type: "scroll", target: "sixteen-engines" },
-    alt: "17 Public Engines - The Computational Core",
+    alt: "18 Public Engines - The Computational Core",
   },
 
   // ==========================================================================
@@ -292,30 +291,26 @@ export const WINGS: WingData[] = [
     slug: "financial-biosensor",
     number: "06",
     title: "Financial\nBiosensor",
-    subtitle: "Clarity Over Anxiety",
-    // ENHANCED: Added 120-minute decision windows, non-predictive framing
+    subtitle: "Decision-Reflection Surface",
     description:
-      "Your body already knows the timing. The Financial Biosensor surfaces it. \
-      Tattva cycles — 5 elements × 24 phases = 120-minute decision windows. \
-      HRV coherence as buy/sell signal. Weekly foresight that doesn't predict the market — \
-      it predicts your capacity to engage with it. Premium. Scientific. Non-predictive.",
+      "Financial Biosensor composes five registered engines and one optional biometric sample into one reading. \
+      The Daily Decision Index is a declared house model: the weights are house constants, not values fitted to data. \
+      It reports what those sources register. It does not decide, and it does not forecast.",
     specs: [
-      { label: "Input", value: "HRV + Tattva" },
-      { label: "Output", value: "Act / Wait Signal" },
-      { label: "Tier", value: "Premium" },
+      { label: "Id", value: "financial-biosensor" },
+      { label: "Kind", value: "Composed surface" },
+      { label: "Claim", value: "House model" },
     ],
     features: [
-      // ENHANCED: Deepened Tattva cycle explanation with elements
       {
-        title: "Tattva-Cycle Decision Windows",
-        desc: "Akasha → Vayu → Agni → Jala → Prithvi. The five elements cycle every 120 minutes. \
-          Agni Tattva (fire) for decisive action. Jala Tattva (water) for flow-state execution. \
-          Prithvi Tattva (earth) for consolidation. Your HRV signature mapped to elemental timing. \
-          Not market prediction — temporal orientation.",
+        title: "Daily Decision Index",
+        desc: "A declared weighted composite over five engine outputs and one optional biometric sample. \
+          The weights are declared by this house; they are not fitted to data. \
+          No claim is made that this number forecasts any financial or other outcome.",
       },
       {
-        title: "Weekly Foresight Dashboard",
-        desc: "7-day rolling coherence forecast. Green windows for action, amber for caution, red for stillness.",
+        title: "Authorship",
+        desc: "This engine does not decide. It reflects. The decision, and its consequences, remain with the practitioner.",
       },
     ],
     cta: "Access Dashboard",
@@ -460,7 +455,7 @@ export const WINGS: WingData[] = [
     features: [
       // ENHANCED: Deepened engine-product mapping with bioelectric rationale
       {
-        title: "17 Public Engines × Physical Form",
+        title: "18 Public Engines × Physical Form",
         desc: "Lion's Mane — neuroplasticity for Panchanga timing practice. Reishi — adaptogenic calm for Biofield mapping. \
           Frankincense — contemplative focus for Sacred Geometry. Each product is keyed to a registry-backed engine \
           and its bioelectric signature. The protocol specifies the pairing. Your body confirms it.",
