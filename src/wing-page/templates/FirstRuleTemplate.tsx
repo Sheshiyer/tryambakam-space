@@ -1,4 +1,5 @@
 import * as React from "react";
+import { FrameworkNote } from "../../source/FrameworkNote";
 import { createCTACallbacks, dispatchCTA } from "../../utils/cta-actions";
 import { ProgressiveImage } from "../components/ProgressiveImage";
 import type { WingData } from "../data";
@@ -102,6 +103,8 @@ export function FirstRuleTemplate({ wing, imageUrl, onClose }: Props) {
         <button type="button" className={styles.ctaBtn} onClick={handleCTA}>
           {wing.cta}
         </button>
+        {/* The founding term and the lineage behind it */}
+        <FrameworkNote slug="self-consciousness-as-technology" withLineage label="Lexicon and lineage" />
       </footer>
     </div>
   );

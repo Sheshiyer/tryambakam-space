@@ -10,11 +10,13 @@ The framework synthesizes Samkhya philosophy, somatic practice, and modern softw
 
 ## Key Concepts
 
-### Kha-Ba-La Framework
-Triadic model mapping consciousness dimensions:
-- **Kha** (ख) — Spirit/Space: The witnessing field, pure awareness
-- **Ba** (ब) — Body: The somatic instrument, breath interface
-- **La** (ल) — Inertia: The binding force, pattern recognition
+### The Kha-Ba-La Triad
+The governing grammar — architecture, not metaphor:
+- **Kha** (ख) sees the pattern.
+- **Ba** (ब) walks it.
+- **La** (ल) is the friction that makes the walking real.
+
+All Kha is philosophy; all Ba is exercise; all La is stuck. The triad co-arises, or it does not arise at all.
 
 ### Purusha Witness
 The observer pattern derived from Samkhya philosophy—the unchanging consciousness that witnesses all experience without identification. The foundational stance for all practices.
@@ -33,8 +35,17 @@ Elemental timing system based on 5 tattvas (elements) × 24 phases = 120-minute 
 ### HRV Coherence
 Cardiac coherence protocol at 0.1 Hz (6 breaths/minute) for autonomic regulation. Heart rate variability as a biosignal for self-integration state.
 
-### The Quine Principle
-Systems-theory concept: the system creates conditions for its own transcendence. Self-generating, self-modifying architecture.
+### The Quine
+The software explores symbolic frameworks as tools for reflection. Its results are interpretations to examine, with assumptions to question. The design aim is independence: the system succeeds when you no longer need it.
+
+### The Lexicon
+The coined terms are defined at source, one page each, with no JavaScript required:
+- https://www.tryambakam.space/noesis/ — the lexicon, manifesto and lineage
+- https://www.tryambakam.space/noesis/self-consciousness-as-technology/
+- https://www.tryambakam.space/noesis/sixteen-engines-one-grammar/
+- https://www.tryambakam.space/noesis/kha-ba-la-triad/
+- https://www.tryambakam.space/noesis/quine/
+- https://www.tryambakam.space/llms-full.txt — the same wording in full
 
 ## Architecture
 
@@ -107,6 +118,7 @@ public/             # Static assets
 
 ### Entry Points
 - `/` — Main application (infinite canvas)
+- `/noesis/` — Static lexicon (crawlable term pages)
 - `index.html` — Single-page app shell
 
 ### Key Source Files

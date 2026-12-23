@@ -1,6 +1,8 @@
 import * as React from "react";
 import manifest from "~/src/artworks/manifest.json";
 import { CTAModalHost } from "~/src/components/CTAModalHost";
+import { surface } from "~/src/data/frameworks";
+import { SourceSections } from "~/src/source/SourceSections";
 import { createCTACallbacks, dispatchCTA, getCTAHref } from "~/src/utils/cta-actions";
 import { WingPage } from "~/src/wing-page";
 import { WINGS } from "~/src/wing-page/data";
@@ -47,6 +49,9 @@ export function LinearMode({ forcedFallback = false }: { forcedFallback?: boolea
         <div className={styles.headerInner}>
           <span className={styles.eyebrow}>{forcedFallback ? "Linear View Active" : "Linear Interface"}</span>
           <h1>TRYAMBAKAM NOESIS</h1>
+          <p className={styles.thesis}>
+            <strong>{surface.title}.</strong> {surface.eyebrow}
+          </p>
           <p className={styles.lead}>
             {forcedFallback
               ? "The immersive canvas could not start here, so this calm linear view keeps every wing available."
@@ -117,8 +122,10 @@ export function LinearMode({ forcedFallback = false }: { forcedFallback?: boolea
         })}
       </main>
 
+      <SourceSections />
+
       <footer className={styles.footer}>
-        <p>Tryambakam Noesis — Self-Consciousness as Technology</p>
+        <p>Tryambakam Noesis — {surface.title}</p>
       </footer>
       </div>
     </>

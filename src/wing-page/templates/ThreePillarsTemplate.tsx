@@ -1,4 +1,5 @@
 import * as React from "react";
+import { FrameworkNote } from "../../source/FrameworkNote";
 import { createCTACallbacks, dispatchCTA } from "../../utils/cta-actions";
 import { ProgressiveImage } from "../components/ProgressiveImage";
 import type { WingData } from "../data";
@@ -67,9 +68,12 @@ export function ThreePillarsTemplate({ wing, imageUrl, onClose }: Props) {
         <div className={styles.headerTitle}>
           {wing.number} {"//"} {wing.title.replace("\n", " ")}
         </div>
-        <button type="button" onClick={onClose} className={styles.closeBtn}>
-          RETURN
-        </button>
+        <div className={styles.headerActions}>
+          <FrameworkNote slug="kha-ba-la-triad" label="Lexicon" />
+          <button type="button" onClick={onClose} className={styles.closeBtn}>
+            RETURN
+          </button>
+        </div>
       </header>
 
       {/* SVG Trinity Connection Lines at the top */}

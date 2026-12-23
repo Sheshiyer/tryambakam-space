@@ -169,6 +169,9 @@ export function App() {
               <a href={`?linear=1#${w.slug}`}>{w.title} [Linear mode]</a>
             </li>
           ))}
+          <li>
+            <a href="/noesis/">The Lexicon</a>
+          </li>
         </ul>
       </nav>
       <CommandPalette />

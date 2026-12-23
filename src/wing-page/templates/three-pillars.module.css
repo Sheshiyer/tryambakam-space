@@ -21,6 +21,12 @@
   font-family: "SF Mono", "SFMono-Regular", ui-monospace, monospace;
 }
 
+.headerActions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
 .headerTitle {
   font-size: 11px;
   color: var(--color-text-secondary);

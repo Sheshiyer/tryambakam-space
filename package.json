@@ -6,7 +6,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite --host",
-    "build": "tsc -b && vite build",
+    "build": "tsc -b && vite build && node scripts/prerender-noesis.mjs && node scripts/assert-noesis.mjs",
     "check:types": "tsc --noEmit -p tsconfig.app.json",
     "check:biome": "biome lint --diagnostic-level=error --no-errors-on-unmatched --files-ignore-unknown=true",
     "check:a11y": "node scripts/check-a11y.mjs",

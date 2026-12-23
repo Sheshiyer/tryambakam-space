@@ -1,5 +1,7 @@
 import * as React from "react";
 import { Modal } from "../../components/Modal";
+import { surface } from "../../data/frameworks";
+import { FrameworkNote } from "../../source/FrameworkNote";
 import { createCTACallbacks, dispatchCTA } from "../../utils/cta-actions";
 import { ProgressiveImage } from "../components/ProgressiveImage";
 import type { WingData } from "../data";
@@ -55,6 +57,7 @@ export function HeroTemplate({ wing, imageUrl, onClose }: Props) {
           <button type="button" className={styles.navLink} onClick={onClose}>
             The Noesis
           </button>
+          <FrameworkNote slug="quine" label="Lexicon" className={styles.navLink} />
           <button type="button" className={styles.navBtn} onClick={onClose}>
             Access {wing.number}
           </button>
@@ -77,6 +80,8 @@ export function HeroTemplate({ wing, imageUrl, onClose }: Props) {
               </span>
             ))}
           </h1>
+
+          <p className={styles.sourceLine}>{surface.eyebrow}</p>
 
           <div className={styles.heroSubhead}>
             {wing.description.split(" ").map((word, i) => (

@@ -1,6 +1,7 @@
 import * as React from "react";
 import { Modal } from "../../components/Modal";
 import { ENGINES, type Engine } from "../../data/engines";
+import { getFramework, termPath } from "../../data/frameworks";
 import { ProgressiveImage } from "../components/ProgressiveImage";
 import type { WingData } from "../data";
 import styles from "./matrix.module.css";
@@ -10,6 +11,8 @@ type Props = {
   imageUrl: string;
   onClose: () => void;
 };
+
+const grammar = getFramework("sixteen-engines-one-grammar");
 
 function cellDirection(engine: Engine): string {
   if (engine.kind === "composed-surface") return "COMPOSED";
@@ -157,6 +160,19 @@ export function EngineMatrixTemplate({ wing, imageUrl, onClose }: Props) {
                 <div className={styles.cliDesc}>-- {f.desc}</div>
               </div>
             ))}
+          </div>
+
+          <div className={styles.dynamicFeatures}>
+            <div className={styles.specHeader} style={{ marginTop: "40px" }}>
+              LEXICON
+            </div>
+            <div className={styles.cliBlock}>
+              <div className={styles.cliTypewriter}>[TERM] {grammar.title}</div>
+              <div className={styles.cliDesc}>-- {grammar.body}</div>
+              <a href={termPath(grammar.slug)} className={styles.termLink}>
+                Read the definition →
+              </a>
+            </div>
           </div>
         </aside>
       </main>
