@@ -99,7 +99,7 @@ export function BeginJourneyTemplate({ wing, imageUrl, onClose }: Props) {
 
         {showLinks && (
           <div className={styles.accessPanel}>
-            <h3 className={styles.accessTitle}>FOUR ACCESS POINTS</h3>
+            <h3 className={styles.accessTitle}>ACCESS POINTS</h3>
             <div className={styles.accessGrid}>
               <a href="/#sixteen-engines" className={styles.accessCard}>
                 <span className={styles.accessIcon}>⌘</span>
@@ -120,6 +120,16 @@ export function BeginJourneyTemplate({ wing, imageUrl, onClose }: Props) {
                 <span className={styles.accessIcon}>✦</span>
                 <span className={styles.accessName}>The Writing</span>
                 <span className={styles.accessDesc}>Essays, reflections, and the witness in words</span>
+              </a>
+              <a href="https://314.tryambakam.space" target="_blank" rel="noopener noreferrer" className={styles.accessCard}>
+                <span className={styles.accessIcon}>◇</span>
+                <span className={styles.accessName}>Noesis Mirror</span>
+                <span className={styles.accessDesc}>An immersive 3D memory-palace viewer</span>
+              </a>
+              <a href="/noesis/" className={styles.accessCard}>
+                <span className={styles.accessIcon}>§</span>
+                <span className={styles.accessName}>The Lexicon</span>
+                <span className={styles.accessDesc}>The coined terms, defined at source</span>
               </a>
             </div>
             <button type="button" className={styles.backBtn} onClick={onClose}>

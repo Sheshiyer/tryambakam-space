@@ -66,7 +66,7 @@ export const WINGS: WingData[] = [
     features: [
       {
         title: "Witness Architecture",
-        desc: "Observer-pattern consciousness engine. Kha (Spirit), Ba (Body), La (Inertia) as computational primitives.",
+        desc: "Observer-pattern consciousness engine. Kha sees the pattern. Ba walks it. La is the friction that makes the walking real.",
       },
       {
         title: "Recursive Insight Loop",

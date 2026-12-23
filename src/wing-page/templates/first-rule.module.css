@@ -428,7 +428,10 @@
   right: 0;
   padding: 16px 24px;
   display: flex;
+  flex-wrap: wrap;
+  align-items: center;
   justify-content: center;
+  gap: 12px;
   z-index: 50;
 }
 
@@ -618,5 +621,22 @@
 
   .fragmentDesc {
     font-size: 0.8rem;
+  }
+}
+
+/* Two stacked actions on small screens: keep them clear of the panels. */
+@media (max-width: 768px) {
+  .shatteredLayout {
+    padding-bottom: 148px;
+  }
+
+  .bottomBar {
+    background: #020202;
+    border-top: 1px solid var(--glitch-border);
+  }
+
+  .bottomBar > button {
+    width: 100%;
+    justify-content: center;
   }
 }

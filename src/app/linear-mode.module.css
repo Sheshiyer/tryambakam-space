@@ -68,6 +68,14 @@
   margin: 0 0 24px;
 }
 
+.thesis {
+  max-width: 55ch;
+  margin: 0 0 16px;
+  font-size: 1.125rem;
+  line-height: 1.6;
+  color: var(--linear-text);
+}
+
 .lead {
   max-width: 55ch;
   font-size: 1.125rem;
