@@ -42,3 +42,11 @@ Manual log. The auto-generated snapshot above was not regenerated.
 - **Contradicted claims.** Checked the same day against Selemene `c50595b`. Face Reading and Biofield are described as previews. NadaBrahman is a raga recommendation with no audio. Sigil Forge does not generate vector geometry. Raga Resonance looks up a chosen melakarta. Panchanga is the five calendar limbs, without auspiciousness or muhurta. Speed lines were removed. Compass views are `4 × 17 = 68` because Financial Biosensor has no direction. The apothecary range matches the 6 products in `products.ts`. The workspace install line is `cargo install noesis-tui`, and the consultation count is the 16 engines that TUI lists. Related to #10. Not merged and not deployed.
 - **#11** is unchanged.
 - **#15** stays open. `public/llms.txt` now says 12 Rust and 6 TypeScript, matching `ts_engines`. The issue's separate request to bind a `15+ Active` floor is not the current copy.
+
+## 📅 23 Dec 2026
+
+Manual log. The auto-generated snapshot above was not regenerated.
+
+- **PR #25** (Noesis lexicon migration) merged into `main` on 23 Dec 2026 at 22:51 IST (`683acfd3`). Remote branch `migration/noesis` was deleted, and follow-up items (lexicon dialog `Escape` bubbling in `src/source/FrameworkNote.tsx:62` and Playwright visual snapshot refresh) are tracked in **#26**.
+- **PR #27** ("Build main when a merge changes more than documents") merged into `main` on 23 Dec 2026 at 23:45 IST (`f0a0fd9e`). Added `ignoreCommand` to `vercel.json` so Vercel builds `main` whenever a merge changes anything outside `docs/` and `*.md`, superseding the 13 Dec note that `main` builds were canceled by the Ignored Build Step. Commit `f0a0fd9e` deployed cleanly on Vercel (`Vercel: success`), and remote branch `deploy/build-rule` was deleted.
+- **Issues:** All 12 open issues (`#1`–`#7`, `#9`–`#11`, `#15`, `#26`) remain open.
