@@ -428,7 +428,7 @@ export const WINGS: WingData[] = [
       },
     ],
     cta: "Start the Hunt",
-    ctaAction: { type: "external", target: "https://18765.tryambakam.space" },
+    ctaAction: { type: "external", target: "https://synchronocities.tryambakam.space" },
     alt: "Infinite Treasure - The Hunt Never Ends",
   },
 
